@@ -6,6 +6,7 @@
 
 - **Text:** unchanged since 2022. The liability rules of the e-Commerce Directive moved into the DSA; Articles 12 to 15 of that directive are deleted ([Article 89](../../extracts/adopted/REG-2022-2065_final-provisions-art84-93.md#article-89)).
 - **Court of Justice:** a marketplace cannot use the liability exemption against duties under the GDPR ([Russmedia](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62023CJ0492), 2 December 2025). Three requests for a preliminary ruling are [pending](#pending).
+- **Court of Justice, algorithms:** a service that uses an algorithm to decide in its own interest whether, how and in what order information is shown has control over it. It is then not a "hosting" service under the e-Commerce Directive ([C-188/24, paragraph 112](../../extracts/court/C-188-24_webgroup-coyote.md#para-112), 16 June 2026). Sorting and indexing alone do not count.
 - **EDPB:** checks that a platform does on its own initiative need a legal basis in the GDPR, usually legitimate interests ([paragraph 17](../../extracts/edpb/GL-3-2025_dsa-gdpr_v2.md#para-17)).
 - **Netherlands:** the ACM received **no orders** under Articles 9 and 10 in 2025 — [Netherlands](../netherlands.md#figures).
 
@@ -40,7 +41,8 @@ In force. The Board plans best practices for orders under Articles 9 and 10 in 2
 ## Open questions
 
 - How far does Russmedia go beyond marketplaces? The [EDPB](../gdpr-interplay.md#marketplaces) applies it only to online marketplaces.
-- Country of origin: in [WebGroup and Coyote](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62024CJ0188) (16 June 2026) the Court ruled out general national criminal-law duties for providers from other Member States. Measures case by case, also on age checks, stay possible under the e-Commerce Directive.
+- **Does C-188/24 also limit [Article 6](../../extracts/adopted/REG-2022-2065_liability-art4-10.md#article-6) DSA?** The judgment is about the directive and does not cite the DSA. The DSA took over the same rule, so probably yes (our reading). That would matter for every feed that ranks content.
+- Country of origin: in [WebGroup and Coyote](../../extracts/court/C-188-24_webgroup-coyote.md#operative-part) (16 June 2026) the Court ruled out general national criminal-law duties for providers from other Member States. Measures case by case, also on age checks, stay possible under the e-Commerce Directive.
 
 ## History
 

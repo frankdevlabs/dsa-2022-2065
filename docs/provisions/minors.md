@@ -5,7 +5,7 @@
 ## Where it stands
 
 - **Commission:** guidelines [C/2025/5519](http://data.europa.eu/eli/C/2025/5519/oj) of 10 October 2025 ([text](../../extracts/guidelines/C-2025-5519_minors.md#para-1)). Proceedings on minors run against Meta, TikTok, Snapchat and four porn platforms ([enforcement](../enforcement.md#table)).
-- **EDPB:** no age check that identifies the user on the basis of Article 28 alone, and no permanent storage of age ([GDPR and DSA](../gdpr-interplay.md#minors)).
+- **EDPB:** avoid age checks that identify the user on the basis of Article 28 alone, and do not store age permanently ([GDPR and DSA](../gdpr-interplay.md#minors)).
 - **Proposal:** the **EU Kids Act**, COM(2026) 681 of 17 September 2026, "specifies and complements" the DSA ([below](#kids-act)).
 - **EDPS:** supports the aims of the Kids Act, but wants age checks to start only when privacy-friendly tools are available in the whole EU ([opinion of 12 November 2026](../../extracts/edpb/EDPS-OP-36-2026_kids-act.md#conclusions)).
 - **Netherlands:** the ACM investigates Roblox since 30 January 2026 ([notice](https://www.acm.nl/nl/publicaties/acm-start-onderzoek-naar-roblox-verband-met-risicos-minderjarigen)) and works with the Commission on Snapchat.
@@ -38,10 +38,10 @@ The DSA text itself is not amended. The proposal gets its own tracker; only thes
 
 | Kids Act | DSA | Effect |
 |---|---|---|
-| [Article 2(6)](../../extracts/proposals/COM-2026-681_kids-act.md#article-2) | [Article 28(1)](../../extracts/adopted/REG-2022-2065_online-platforms-art19-28.md#article-28-1) | Who meets the Kids Act is deemed to meet Article 28(1) |
+| [Article 2(6)](../../extracts/proposals/COM-2026-681_kids-act.md#article-2) | [Article 28(1)](../../extracts/adopted/REG-2022-2065_online-platforms-art19-28.md#article-28-1) | Platforms that meet the Kids Act are deemed to meet Article 28(1), for the matters the Kids Act covers |
 | [Article 5](../../extracts/proposals/COM-2026-681_kids-act.md#article-5) | [Article 33](../../extracts/adopted/REG-2022-2065_vlops-art33-43.md#article-33), [Article 34](../../extracts/adopted/REG-2022-2065_vlops-art33-43.md#article-34), [Article 37](../../extracts/adopted/REG-2022-2065_vlops-art33-43.md#article-37) | Compliance plan and audit |
-| [Article 19(2)](../../extracts/proposals/COM-2026-681_kids-act.md#article-19) | [Article 17(1)](../../extracts/adopted/REG-2022-2065_hosting-art16-18.md#article-17-1) | Refusal because of age needs a statement of reasons |
-| [Article 34](../../extracts/proposals/COM-2026-681_kids-act.md#article-34) | [Chapter IV](../../extracts/adopted/REG-2022-2065_national-authorities-art49-60.md#article-49) | DSA authorities and powers apply |
+| [Article 19(2)](../../extracts/proposals/COM-2026-681_kids-act.md#article-19) | [Article 17(1)](../../extracts/adopted/REG-2022-2065_hosting-art16-18.md#article-17-1) | A restriction after a report by a minor counts as a restriction of visibility |
+| [Article 34](../../extracts/proposals/COM-2026-681_kids-act.md#article-34) | [Chapter IV](../../extracts/adopted/REG-2022-2065_national-authorities-art49-60.md#article-49) | DSA authorities and powers apply; for AI services also those of the AI Act |
 | [Article 35](../../extracts/proposals/COM-2026-681_kids-act.md#article-35) | [Article 66](../../extracts/adopted/REG-2022-2065_commission-enforcement-art64-83.md#article-66), [Article 73](../../extracts/adopted/REG-2022-2065_commission-enforcement-art64-83.md#article-73) | Faster procedure |
 | [Article 36](../../extracts/proposals/COM-2026-681_kids-act.md#article-36) | [Article 43](../../extracts/adopted/REG-2022-2065_vlops-art33-43.md#article-43) | Extra supervisory fee |
 
@@ -52,7 +52,7 @@ In force; guidelines final; proposal with Parliament and Council.
 ## Open questions
 
 - **Know the age, but do not collect it.** Article 28(3) and data protection pull one way; the guidelines and the enforcement pull the other. The EDPB answer is a check per risk ([paragraph 101](../../extracts/edpb/GL-3-2025_dsa-gdpr_v2.md#para-101)).
-- **National age rules.** The Court of Justice limits general national duties for providers from other Member States ([C-188/24](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62024CJ0188), 16 June 2026).
+- **National age rules.** The Court of Justice rules out a general national duty for providers from other Member States; measures against a given service stay possible under conditions ([C-188/24](../../extracts/court/C-188-24_webgroup-coyote.md#operative-part), 16 June 2026).
 
 ## History
 

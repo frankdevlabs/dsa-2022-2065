@@ -33,8 +33,8 @@ In force. Two proposals add to it:
 
 | Proposal | What it adds |
 |---|---|
-| EU Kids Act | A refusal of access because of age counts as a restriction that needs a statement of reasons — [Article 19(2)](../../extracts/proposals/COM-2026-681_kids-act.md#article-19); complaint route — [Article 29(5)](../../extracts/proposals/COM-2026-681_kids-act.md#article-29) |
-| European Product Act | Marketplaces handle notices on unsafe products within three working days and suspend sellers who often offer them — [Article 20(9) and (10)](../../extracts/proposals/COM-2026-1184_european-product-act.md#article-20) |
+| EU Kids Act | A restriction after a report by a minor counts as a restriction of visibility, so it needs a statement of reasons — [Article 19(2)](../../extracts/proposals/COM-2026-681_kids-act.md#article-19); complaint route — [Article 29(5)](../../extracts/proposals/COM-2026-681_kids-act.md#article-29) |
+| European Product Act | Marketplaces handle notices on product compliance within three working days and suspend sellers who often offer them — [Article 20(9) and (10)](../../extracts/proposals/COM-2026-1184_european-product-act.md#article-20) |
 
 ## Open questions
 

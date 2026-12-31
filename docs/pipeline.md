@@ -30,7 +30,7 @@ Six level 2 acts are final and one is announced. Of the Commission guidelines tw
 |---|---|---|
 | **Revised election guidelines** | Draft of 10 November 2026. The Board expected adoption before the end of 2026 ([statement](https://digital-strategy.ec.europa.eu/en/news/press-statement-european-board-digital-services-following-its-21st-meeting)); not found on 31 December 2026 | No date set |
 | **Guidelines on ad repositories** | Evidence collected; consultation on a draft in 2027 | Second quarter of 2028 |
-| **Delegated regulation on Article 40(1)** | Announced on 1 December 2026; no draft ([page](https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/19916_en)) | No date set |
+| **Delegated regulation on Article 40(1)** | Announced on 1 December 2026; no draft ([page](https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/19916_en)) | First quarter of 2027 |
 | **EDPB guidance on Article 40** | Announced in the [consultation report](https://www.edpb.europa.eu/documents/guideline/guidelines-32025-on-the-interplay-between-the-dsa-and-the-gdpr_en) | No date set |
 | **Delegated act on counting users** ([Article 33(3)](../extracts/adopted/REG-2022-2065_vlops-art33-43.md#article-33-3)) | The General Court says that the method belongs in a delegated act; the Commission appealed ([court cases](enforcement.md#courts)) | None announced |
 

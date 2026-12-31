@@ -5,7 +5,7 @@
 ## Where it stands
 
 - **Vetted researchers:** can apply through their coordinator since the [Delegated Regulation (EU) 2025/2050](../../extracts/implementation/DR-2025-2050_data-access-art40_final.md).
-- **Authorities:** a **second delegated act**, on access for the Commission and the coordinators ([Article 40(1)](../../extracts/adopted/REG-2022-2065_vlops-art33-43.md#article-40-1)), was announced on 1 December 2026. There is no draft yet ([initiative 19916](https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/19916_en)).
+- **Authorities:** a **second delegated act**, on access for the Commission and the coordinators ([Article 40(1)](../../extracts/adopted/REG-2022-2065_vlops-art33-43.md#article-40-1)), was announced on 1 December 2026. There is no draft yet; the Commission plans it for the first quarter of 2027 ([initiative 19916](https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/19916_en)).
 - **Enforcement:** X was fined EUR 40 million for blocking access to public data ([decision](../../extracts/enforcement/DEC-2025-12-05_x.md#article-3)). Meta and TikTok face preliminary findings since 24 October 2025 ([press release](https://ec.europa.eu/commission/presscorner/detail/en/ip_25_2503)).
 - **EDPB:** will deal with Article 40 separately; no date set ([consultation report](https://www.edpb.europa.eu/documents/guideline/guidelines-32025-on-the-interplay-between-the-dsa-and-the-gdpr_en)).
 - **Netherlands:** no vetted researcher in 2025. The AP advises the ACM on data protection in each application ([Article 2.9](../../extracts/transposition-nl/BWBR0050739_uitvoeringswet.md#article-2-9)).

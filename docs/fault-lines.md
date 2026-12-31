@@ -15,8 +15,8 @@ What is contested now, by whom, and why it matters. Detail per subject: [`provis
 ## Access to the Commission's file
 
 - **Contested:** whether companies see enough of the evidence. Only certain outside advisers get full access under [Article 5](../extracts/implementation/IR-2023-1201_proceedings-art83_final.md#article-5) of Implementing Regulation (EU) 2023/1201.
-- **Who:** X, Temu, PDD and Alibaba say that this rule breaches their rights of defence.
-- **Why it matters:** if the General Court agrees, all four fines are at risk, because the same rule was used each time (our reading).
+- **Who:** X, Temu, PDD and the AliExpress companies say that this rule breaches their rights of defence.
+- **Why it matters:** if the General Court agrees, the fines for X, Temu and AliExpress are at risk (our reading).
 
 <a id="counting"></a>
 ## How do you count users?
@@ -43,11 +43,20 @@ What is contested now, by whom, and why it matters. Detail per subject: [`provis
 
 → [positions](stakeholders.md#edpb)
 
+<a id="algorithm"></a>
+## Is a ranking platform still a neutral host?
+
+- **Contested:** whether a platform that ranks content keeps the liability exemption of [Article 6](../extracts/adopted/REG-2022-2065_liability-art4-10.md#article-6).
+- **Who:** the Court of Justice says of the e-Commerce Directive: an operator whose algorithm decides, in its own interest, whether and in what order information is shown has control over it and is no hosting provider ([C-188/24, paragraph 112](../extracts/court/C-188-24_webgroup-coyote.md#para-112)). National courts must check this per service.
+- **Why it matters:** the DSA took over the same rule. If the judgment carries over (our reading), feeds of large platforms could lose the exemption, and the ban on general monitoring with it.
+
+→ [liability](provisions/intermediary-liability.md)
+
 <a id="national"></a>
 ## How much room is left for national rules?
 
 - **Contested:** whether Member States may add duties for platforms from other Member States.
-- **Who:** the Court of Justice set limits in [WebGroup and Coyote](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62024CJ0188) (16 June 2026). A German court asks the same for rules on news selection ([C-474/25](../extracts/court/CJEU_pending-cases.md#c-474-25)).
+- **Who:** the Court of Justice ruled out a general duty, but allows measures against a given service under conditions ([WebGroup and Coyote](../extracts/court/C-188-24_webgroup-coyote.md#operative-part), 16 June 2026). A German court asks the same for rules on news selection ([C-474/25](../extracts/court/CJEU_pending-cases.md#c-474-25)).
 - **Why it matters:** Member States draft their own age limits for social media. The Kids Act is meant to replace that patchwork.
 
 <a id="simplify"></a>

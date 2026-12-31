@@ -5,7 +5,7 @@
 ## Where it stands
 
 - **Commission:** four fines since December 2025, together **EUR 2.78 billion** ([fines](../enforcement.md#fines)).
-- **Member States:** the Commission took **Spain, Portugal, Poland and the Czech Republic** to the Court of Justice, because they had not given their coordinator its powers in time ([claims](../../extracts/court/CJEU_pending-cases.md#c-841-25)). No judgment found. Procedures against Croatia and Bulgaria also continue ([Commission page](https://digital-strategy.ec.europa.eu/en/policies/dsa-dscs)).
+- **Member States:** the Commission took **Spain, Portugal, Poland and the Czech Republic** to the Court of Justice, because their coordinator lacked powers and penalty rules were missing; Poland had not appointed one either ([claims](../../extracts/court/CJEU_pending-cases.md#c-841-25)). No judgment found. Procedures against Croatia and Bulgaria also continue ([Commission page](https://digital-strategy.ec.europa.eu/en/policies/dsa-dscs)).
 - **Board:** will give an opinion on its own functioning in 2027; the Commission reports by 18 February 2027 ([Article 91(7)](../../extracts/adopted/REG-2022-2065_final-provisions-art84-93.md#article-91-7)).
 - **Netherlands:** ACM and AP ([Netherlands](../netherlands.md#supervisors)).
 
