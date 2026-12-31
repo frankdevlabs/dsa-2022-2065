@@ -2,89 +2,99 @@
 # tracker.yaml — the SINGLE source of truth for this tracker's file identity.
 #
 # This is the one place that says *which* EU file this repo follows. Everything
-# else (CLAUDE.md, README.md, STATUS.md, the skills' scope checks) reads from
-# here or is filled from here by `python3 bootstrap.py`.
+# else (CLAUDE.md, README.md, STATUS.md, the skills' scope checks) reads from here.
 #
-# It ships FILLED IN with file 2025/0360 (COD) — the Digital Omnibus — as a
-# complete worked example, matching the EXAMPLE content elsewhere in the repo.
-# To start a new tracker:
-#   1. Replace every value below with your file's.
-#   2. Run `python3 bootstrap.py` to push the <PLACEHOLDER> tokens into the
-#      static docs (CLAUDE.md, README.md, STATUS.template.md -> STATUS.md).
-#   3. Replace the EXAMPLE-marked content (see SETUP.md).
-# See SETUP.md for the full checklist.
+# This tracker follows file 2020/0361 (COD) — the Digital Services Act (DSA),
+# adopted as Regulation (EU) 2022/2065 — its application and its enforcement.
+# The daily routine's prompt (~/law-tracker/prompt-dsa.md) mirrors the watchlist
+# below: change both together.
 # ============================================================================
 
 # --- Identity ---------------------------------------------------------------
-file_id: "2025/0360 (COD)"                # interinstitutional file number + procedure type
-short_name: "Digital Omnibus (data/cyber)"
-strand: "GDPR, ePrivacy/cookies, P2B, cyber incident-reporting"
+file_id: "2020/0361 (COD)"                # interinstitutional file number + procedure type
+short_name: "Digital Services Act"
+strand: "online intermediary services — liability, notices on illegal content, advertising, recommender systems, protection of minors, marketplaces, systemic risks of very large platforms, supervision, and the relation with the GDPR"
+
+# The adopted act. The repo follows its application (post-adoption profile).
+adopted:
+  id: "Regulation (EU) 2022/2065"
+  date: "2022-10-19"                      # published OJ L 277, 27 October 2022
+  in_force: "2022-11-16"
+  applies: "2024-02-17"
+  eli: "http://data.europa.eu/eli/reg/2022/2065/oj"
 
 proposal:
-  id: "COM(2025) 837"                     # Commission proposal id (without "final")
-  date: "2025-11-19"                      # ISO
-  swd: "SWD(2025) 836"                    # accompanying staff working doc, if any
-  celex: "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025PC0837"
-  oeil: "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0360(COD)"
+  id: "COM(2020) 825"                     # Commission proposal id (without "final")
+  date: "2020-12-15"                      # ISO
+  swd: "SWD(2020) 348"                    # impact assessment
+  celex: "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52020PC0825"
+  oeil: "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2020/0361(COD)"
 
-# Sibling file(s) that are easy to confuse with this one and must NOT be tracked
-# here. Drives the scope-guard text in CLAUDE.md/README and the skills' scope rule.
+# Files that are easy to confuse with this one and must NOT be tracked here.
+# Drives the scope-guard text in CLAUDE.md/README and the skills' scope rule.
 keep_apart:
-  - file_id: "2025/0359 (COD)"
-    note: "AI-Act Digital Omnibus — a separate, faster file on the AI Act strand"
+  - file_id: "2026/0286 (COD)"
+    note: "EU Kids Act, COM(2026) 681 — will get its own tracker. In scope here ONLY for provisions that directly interact with DSA articles; procedural steps only if they change such a provision"
+  - file_id: "2026/0356 (COD)"
+    note: "Digital Fairness Act, COM(2026) 1100 — same rule: ONLY provisions that directly interact with DSA articles"
+  - file_id: "2025/0360 (COD)"
+    note: "Digital omnibus (data, privacy, cyber), COM(2025) 837 — tracked in the sibling repo digital-omnibus-2025-0360. In scope here only if it starts to change the DSA"
+  - file_id: "2026/0390 (COD)"
+    note: "European Product Act, COM(2026) 1184 — tracked in the sibling repo european-product-act-2026-0390. In scope here ONLY for Articles 19 and 20 (online marketplaces)"
+  - file_id: "2026/0399 (COD)"
+    note: "Circular Economy Act, COM(2026) 1162 — in scope here ONLY for Articles 22 and 43(4)"
+  - file_id: "2020/0374 (COD)"
+    note: "Digital Markets Act, Regulation (EU) 2022/1925 — not tracked here"
+  - file_id: "Regulation (EU) 2024/1689"
+    note: "AI Act — not tracked here; the AI omnibus has its own tracker"
+  - file_id: "Regulation (EU) 2024/900"
+    note: "Transparency of political advertising — not tracked here, also where the same authorities supervise it"
 
-legal_bases: ["Article 16(2) TFEU", "Article 114 TFEU"]
+legal_bases: ["Article 114 TFEU"]
 
-# Existing laws this file amends/repeals. Drives docs/instruments/ pages.
+# The act itself and the acts adopted under it.
 instruments:
-  - { name: "GDPR", celex: "2016/679" }
-  - { name: "ePrivacy Directive", celex: "2002/58" }
-  - { name: "NIS2 Directive", celex: "2022/2555" }
-  - { name: "P2B Regulation", celex: "2019/1150" }
+  - { name: "Digital Services Act", celex: "2022/2065" }
+  - { name: "Delegated Regulation: supervisory fees", celex: "2023/1127" }
+  - { name: "Implementing Regulation: conduct of proceedings", celex: "2023/1201" }
+  - { name: "Delegated Regulation: independent audits", celex: "2024/436" }
+  - { name: "Implementing Regulation: information sharing system", celex: "2024/607" }
+  - { name: "Implementing Regulation: templates for transparency reports", celex: "2024/2835" }
+  - { name: "Delegated Regulation: data access for researchers", celex: "2025/2050" }
 
-# The per-version operative-text file set under extracts/. EACH compromise
-# version gets one file per slice, named ST-<nnnn>-<yyyy>_<slice>.md, so
-# `git diff` between versions lines up. For another file these slices differ —
-# they follow your file's article groupings, not these.
+# The operative-text file set under extracts/. The adopted act is split by
+# subject: REG-2022-2065_<slice>.md in extracts/adopted/.
 extract_slices:
-  - gdpr-art3-amendments
-  - eprivacy-art5
-  - cyber-art6-9
-  - final-art10-11
-  - recitals
-  # 2025/0360 also carries these informational cross-ref slices in some versions:
-  - dataact-art1
-  - sdg-art2
-  - eudpr-art4
+  - general-provisions-art1-3             # Chapter I — subject matter, scope, definitions
+  - liability-art4-10                     # Chapter II — liability, no general monitoring, orders
+  - all-providers-art11-15                # Chapter III, Section 1 — contact points, terms, transparency
+  - hosting-art16-18                      # Section 2 — notices, statement of reasons, criminal offences
+  - online-platforms-art19-28             # Section 3 — complaints, disputes, flaggers, design, ads, minors
+  - marketplaces-art29-32                 # Section 4 — traders and consumers
+  - vlops-art33-43                        # Section 5 — systemic risks, audits, data access, fee
+  - codes-standards-art44-48              # Section 6 — standards, codes of conduct, crisis protocols
+  - national-authorities-art49-60         # Chapter IV, Sections 1 and 2 — coordinators, powers, penalties
+  - board-art61-63                        # Section 3 — European Board for Digital Services
+  - commission-enforcement-art64-83       # Section 4 — powers of the Commission
+  - final-provisions-art84-93             # Sections 5 and 6, Chapter V — review, application
+  - recitals                              # all 156 recitals
+  - corrigenda                            # corrections published in the Official Journal
 
-# OLP actor skeleton for STATUS.md "Where each institution stands".
+# The negotiation is closed. Kept for the skills; the actors that matter now are
+# in STATUS.md "Where each institution stands".
 co_legislators:
   council:
-    config: "working party / Antici Group (Simplification)"
+    config: "closed — act adopted 4 October 2022"
   parliament:
-    committees_responsible: ["ITRE", "LIBE"]   # joint, Rule 59
-    committees_opinion: ["IMCO", "JURI"]
+    committees_responsible: []             # closed — first reading 5 July 2022
+    committees_opinion: []
 
-# Advisory bodies that must be / have been consulted (drives the STATUS advisory table).
-advisory_bodies: ["EDPB-EDPS", "ECB", "EESC", "CoR"]
+advisory_bodies: ["EDPB", "EDPS", "European Board for Digital Services"]
 
 # ============================================================================
 # Watchlist — the sources the daily tracker monitors. Consumed by
 # .claude/skills/resolve-tracker-issue (tracker_issues.py joins each flagged
-# "[tracker]" issue to its `affects` list). The same mapping must be mirrored in
-# the cron prompt (~/law-tracker/prompt.md) — keep the two in sync.
-#
-# This ships with a REPRESENTATIVE SUBSET of the 35 sources used for 2025/0360
-# (full list lived in the old data/watchlist.yaml). Replace with your file's
-# sources. Fields per source:
-#   tier        T1 (institutional) | T2 (stakeholder) | T3 (social)
-#   kind        institutional | stakeholder | social
-#   label       human-readable name (matches the issue body "**Source:**")
-#   url         watched URL (T1/T2); omitted for T3 (Bluesky uses handle/did)
-#   handle/did  Bluesky actor (T3 only)
-#   document_id optional join to data/documents.yaml (when the source IS a doc)
-#   affects     downstream files/dirs to review on a substantive hit
-#   notes       fetch quirks / scope rules
+# source to its `affects` surfaces). IDs are stable: never reuse a retired one.
 # ============================================================================
 watchlist:
   sources:
@@ -92,77 +102,184 @@ watchlist:
     T1-01:
       tier: T1
       kind: institutional
-      label: "OEIL — Parliament procedure file (HTML)"
-      url: "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0360(COD)"
-      document_id: OEIL-2025-0360
-      affects: [STATUS.md, TIMELINE.md]
+      label: "EU law database (Cellar) — every act based on, amending, correcting or consolidating the DSA"
+      url: "https://publications.europa.eu/webapi/rdf/sparql?format=text%2Fcsv&query=PREFIX%20cdm%3A%20%3Chttp%3A%2F%2Fpublications.europa.eu%2Fontology%2Fcdm%23%3E%20SELECT%20DISTINCT%20%3Fc%20%3Fd%20%3Fp%20WHERE%20%7B%20%3Ft%20owl%3AsameAs%20%3Chttp%3A%2F%2Fpublications.europa.eu%2Fresource%2Fcelex%2F32022R2065%3E%20.%20VALUES%20%3Fp%20%7B%20cdm%3Aresource_legal_based_on_resource_legal%20cdm%3Aresource_legal_amends_resource_legal%20cdm%3Aresource_legal_proposes_to_amend_resource_legal%20cdm%3Aresource_legal_corrects_resource_legal%20cdm%3Aact_consolidated_consolidates_resource_legal%20%7D%20%3Fw%20%3Fp%20%3Ft%20%3B%20cdm%3Aresource_legal_id_celex%20%3Fc%20.%20OPTIONAL%20%7B%20%3Fw%20cdm%3Awork_date_document%20%3Fd%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fd%29"
+      affects: [extracts/implementation/, extracts/adopted/, docs/pipeline.md, docs/what-changed.md, STATUS.md, TIMELINE.md]
+      notes: >-
+        HIGHEST PRIORITY. SPARQL query on 32022R2065; returns a CSV with CELEX number, date and relation. Detection is per CELEX number: compare with seen_refs. Numbers of the form 5....IP.... are resolutions of Parliament: record them silently, unless the title names the DSA. A relation "proposes_to_amend" is always a hit.
+    T1-02:
+      tier: T1
+      kind: institutional
+      label: "EU law database (Cellar) — court cases and Commission documents that cite the DSA"
+      url: "https://publications.europa.eu/webapi/rdf/sparql?format=text%2Fcsv&query=PREFIX%20cdm%3A%20%3Chttp%3A%2F%2Fpublications.europa.eu%2Fontology%2Fcdm%23%3E%20SELECT%20DISTINCT%20%3Fc%20%3Fd%20%3Fti%20WHERE%20%7B%20%3Ft%20owl%3AsameAs%20%3Chttp%3A%2F%2Fpublications.europa.eu%2Fresource%2Fcelex%2F32022R2065%3E%20.%20%3Fw%20%3Fp%20%3Ft%20%3B%20cdm%3Aresource_legal_id_celex%20%3Fc%20%3B%20cdm%3Awork_date_document%20%3Fd%20.%20FILTER%28REGEX%28STR%28%3Fc%29%2C%22%5E%286%7C5%5B0-9%5D%7B4%7D%28PC%7CXC%7CDC%29%29%22%29%20%26%26%20%3Fd%20%3E%20%222025-07-01%22%5E%5Exsd%3Adate%29%20OPTIONAL%20%7B%20%3Fe%20cdm%3Aexpression_belongs_to_work%20%3Fw%20%3B%20cdm%3Aexpression_uses_language%20%3Chttp%3A%2F%2Fpublications.europa.eu%2Fresource%2Fauthority%2Flanguage%2FENG%3E%20%3B%20cdm%3Aexpression_title%20%3Fti%20%7D%20%7D%20ORDER%20BY%20DESC%28%3Fd%29"
+      affects: [docs/enforcement.md, extracts/court/, extracts/proposals/, docs/fault-lines.md, STATUS.md, TIMELINE.md]
+      notes: >-
+        SPARQL query; returns CELEX number, date and English title. Sector 6 (cases): new case, judgment, order or appeal is a hit, also a request for a preliminary ruling and an infringement case against a Member State. The query needs the date and the title of the work, so a judgment can also show without a title. Sector 5 (proposals, reports, notices): most only mention the DSA. Open the text and search for 2022/2065 in the articles; a hit only if an article changes, fills in or uses a DSA article.
     T1-03:
       tier: T1
       kind: institutional
-      label: "EUR-Lex Cellar — Commission proposal (CELEX 52025PC0837)"
-      url: "https://publications.europa.eu/resource/celex/52025PC0837"
-      document_id: COM-2025-837
-      affects: [extracts/commission/, STATUS.md, TIMELINE.md]
-      notes: "Machine-readable fallback for AWS-WAF-blocked EUR-Lex pages. Base text rarely changes."
+      label: "Commission — table of designated services and enforcement steps"
+      url: "https://digital-strategy.ec.europa.eu/en/policies/list-designated-vlops-and-vloses"
+      document_id: DSA-SUPERVISION-TABLE
+      affects: [docs/enforcement.md, extracts/enforcement/, docs/provisions/systemic-risks-audits.md, STATUS.md, TIMELINE.md]
+      notes: >-
+        The official list of designations and enforcement steps per service. Detection per line "DD.MM.YYYY: step" per service. Fines, non-compliance decisions, commitments, preliminary findings, new proceedings and designations are hits. A request for information is a silent table row.
+    T1-04:
+      tier: T1
+      kind: institutional
+      label: "Commission — RSS of Shaping Europe's digital future"
+      url: "https://digital-strategy.ec.europa.eu/en/rss.xml"
+      affects: [docs/enforcement.md, docs/pipeline.md, extracts/guidelines/, STATUS.md, TIMELINE.md]
+      notes: >-
+        Ten newest items of the whole site; use the DSA items only. New guidelines, consultations, codes of conduct, decisions. One issue per event, also when T1-03 or T1-05 shows it too.
+    T1-05:
+      tier: T1
+      kind: institutional
+      label: "Commission — consultations on digital policy"
+      url: "https://digital-strategy.ec.europa.eu/en/consultations"
+      affects: [docs/pipeline.md, STATUS.md, TIMELINE.md]
+      notes: >-
+        Consultations with their opening and closing dates. Hits: a new DSA consultation, an extended deadline. Known: election guidelines (closed 1 December 2026), advertising repositories (closed 9 December 2026), evaluation (open until 22 January 2027).
+    T1-06:
+      tier: T1
+      kind: institutional
+      label: "Commission — library of digital policy documents"
+      url: "https://digital-strategy.ec.europa.eu/en/library"
+      affects: [docs/pipeline.md, extracts/guidelines/, sources/README.md, STATUS.md, TIMELINE.md]
+      notes: >-
+        Newest documents. The final revised election guidelines will show here. DSA studies are a timeline row at most.
+    T1-07:
+      tier: T1
+      kind: institutional
+      label: "Commission — evaluation of the DSA (initiative 20037)"
+      url: "https://ec.europa.eu/info/law/better-regulation/brpapi/groupInitiatives/20037"
+      document_id: CFE-EVALUATION-2026
+      affects: [docs/pipeline.md, docs/fault-lines.md, STATUS.md, TIMELINE.md]
+      notes: >-
+        JSON. Fields: stage, publications (type, publishedDate, endDate). A new publication type or a changed end date is a hit; a changed number of responses is not. Reports under Article 91: 18 February 2027 (small firms; the Board) and 17 November 2027 (evaluation).
+    T1-08:
+      tier: T1
+      kind: institutional
+      label: "European Board for Digital Services — meetings, reports, opinions"
+      url: "https://digital-strategy.ec.europa.eu/en/policies/dsa-board"
+      document_id: EBDS-WP-2027
+      affects: [docs/pipeline.md, docs/institutional-positions.md, STATUS.md, TIMELINE.md]
+      notes: >-
+        Press statements and documents of the Board. Detection per link. Expected in 2027: best practices on orders (Articles 9 and 10), notices (Article 16) and complaints (Article 53), opinion on its own functioning.
     T1-09:
       tier: T1
       kind: institutional
-      label: "Austrian Parliament — EU dossier (hosts Council LIMITE texts)"
-      url: "https://www.parlament.gv.at/gegenstand/XXVIII/EU/73322"
-      affects: [extracts/council/, docs/provisions/, STATUS.md, TIMELINE.md, docs/institutional-positions.md, data/positions.csv]
-      notes: "HIGHEST PRIORITY for new Council LIMITE compromise texts. A new ST version -> hand off to the transcribe-council-extract skill, then cascade through provisions/positions."
+      label: "EDPB — Guidelines 3/2025 on the DSA and the GDPR"
+      url: "https://www.edpb.europa.eu/documents/guideline/guidelines-32025-on-the-interplay-between-the-dsa-and-the-gdpr_en"
+      document_id: EDPB-GL-3-2025
+      affects: [docs/gdpr-interplay.md, extracts/edpb/, STATUS.md, TIMELINE.md]
+      notes: >-
+        Version 2.0 is final. Hits: a new version, a corrigendum, an annex.
+    T1-10:
+      tier: T1
+      kind: institutional
+      label: "EDPB — documents"
+      url: "https://www.edpb.europa.eu/documents/documents_en"
+      affects: [docs/gdpr-interplay.md, extracts/edpb/, sources/README.md, STATUS.md, TIMELINE.md]
+      notes: >-
+        HIGH PRIORITY. Newest documents. Hits: guidance, opinions, letters or statements on the DSA, data access for researchers (Article 40), age assurance, online platforms, or cooperation between regulators. Skip opinions on certification and binding corporate rules.
+    T1-11:
+      tier: T1
+      kind: institutional
+      label: "EDPB — news"
+      url: "https://www.edpb.europa.eu/news_en"
+      affects: [docs/gdpr-interplay.md, STATUS.md, TIMELINE.md]
+      notes: >-
+        Use the items marked "EDPB News"; skip "National News" unless the item applies the DSA. Work announced after plenary meetings, for example on Article 40 DSA.
+    T1-12:
+      tier: T1
+      kind: institutional
+      label: "OEIL — Parliament procedure file 2026/0286(COD), EU Kids Act"
+      url: "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0286(COD)"
+      document_id: COM-2026-681
+      affects: [docs/provisions/minors.md, extracts/proposals/, docs/what-changed.md, STATUS.md, TIMELINE.md]
+      notes: >-
+        ONLY when a new text (committee report, Council mandate, final act) changes one of the articles in extracts/proposals/COM-2026-681_kids-act.md or amends the DSA. Other steps: record silently. The proposal will get its own tracker.
     T1-13:
       tier: T1
       kind: institutional
-      label: "EDPB–EDPS Joint Opinion"
-      url: "https://www.edpb.europa.eu/our-work-tools/our-documents/edpbedps-joint-opinion/edpb-edps-joint-opinion-22026-proposal_en"
-      document_id: EDPB-EDPS-JO-2-2026
-      affects: [docs/advisory/edpb-edps-jo-2-2026.md, docs/institutional-positions.md]
+      label: "OEIL — Parliament procedure file 2026/0356(COD), Digital Fairness Act"
+      url: "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0356(COD)"
+      document_id: COM-2026-1100
+      affects: [docs/provisions/dark-patterns.md, docs/provisions/advertising.md, extracts/proposals/, docs/what-changed.md, STATUS.md, TIMELINE.md]
+      notes: >-
+        ONLY when a new text changes one of the articles in extracts/proposals/COM-2026-1100_dfa.md or amends the DSA. Other steps: record silently.
     T1-14:
       tier: T1
       kind: institutional
-      label: "officielebekendmakingen.nl — Kamervragen (vragen + Aanhangsel) [EXEMPLAR — retune per file]"
-      url: "https://zoek.officielebekendmakingen.nl/rss?q=(c.product-area==%22officielepublicaties%22)and(((w.publicatienaam==%22Kamervragen+(Aanhangsel)%22)or(w.publicatienaam==%22Kamervragen+zonder+antwoord%22)))and((cql.textAndIndexes=%22Omnibus%22)and((cql.textAndIndexes=%22privacy%22)or(cql.textAndIndexes=%22gegevensbescherming%22)or(cql.textAndIndexes=%22AVG%22)))&svel=Publicatiedatum&svol=Aflopend"
-      affects: [docs/member-state-positions.md, STATUS.md, TIMELINE.md]
+      label: "OEIL — Parliament procedure file 2025/0360(COD), digital omnibus"
+      url: "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0360(COD)"
+      affects: [docs/instruments/related-instruments.md, docs/gdpr-interplay.md, TIMELINE.md]
       notes: >-
-        EXEMPLAR (shown tuned for the Digital Omnibus reference file). A Dutch Kamervragen RSS feed from
-        officielebekendmakingen.nl, ORing the two publicatienaam values 'Kamervragen (Aanhangsel)' (the
-        ah-tk-… answers) and 'Kamervragen zonder antwoord' (the kv-tk-… questions), with file-specific
-        keywords ANDed in via cql.textAndIndexes (single '=', NOT '=='; the '==' exact-phrase form returns 0).
-        Newest-first (svel=Publicatiedatum&svol=Aflopend). When bootstrapping a new tracker, REPLACE the
-        keyword terms with ones specific to that file and verify the feed is small and on-topic before relying
-        on it. kv-tk-…=question filed, ah-tk-…=government answer (incl. uitstel-beantwoording). Route to
-        docs/member-state-positions.md.
-    # --- Tier 2: NGO / journalism / law firm -------------------------------
+        ONLY if a new text adds a change to the DSA. On 31 December 2026 none does. The file has its own tracker, digital-omnibus-2025-0360. Other steps: record silently.
+    T1-15:
+      tier: T1
+      kind: institutional
+      label: "Officiële bekendmakingen — publications with 'digitaledienstenverordening'"
+      url: "https://zoek.officielebekendmakingen.nl/rss?q=(c.product-area==%22officielepublicaties%22)and(cql.textAndIndexes=%22digitaledienstenverordening%22)&svel=Publicatiedatum&svol=Aflopend"
+      affects: [docs/netherlands.md, extracts/transposition-nl/, STATUS.md, TIMELINE.md]
+      notes: >-
+        Full-text query: Staatsblad, Staatscourant and parliamentary papers. Many hits mention the DSA in passing; open the document before filing it. Hits: the bill that amends the Uitvoeringswet, the temporary change of the Regeling gegevensverstrekking ACM 2019, bill 37048, answers of ministers on the DSA.
+    T1-16:
+      tier: T1
+      kind: institutional
+      label: "Basiswettenbestand — Uitvoeringswet digitaledienstenverordening (BWBR0050739)"
+      url: "https://zoekservice.overheid.nl/sru/Search?operation=searchRetrieve&version=1.2&x-connection=BWB&query=dcterms.identifier==BWBR0050739&maximumRecords=10"
+      document_id: BWBR0050739
+      affects: [docs/netherlands.md, extracts/transposition-nl/, STATUS.md, TIMELINE.md]
+      notes: >-
+        XML list of versions. Detection per version start date. Known: 4 February 2025, 9 May 2025, 1 September 2025, 1 November 2026.
+    T1-17:
+      tier: T1
+      kind: institutional
+      label: "ACM — news"
+      url: "https://www.acm.nl/nl/nieuws"
+      affects: [docs/netherlands.md, docs/enforcement.md, STATUS.md, TIMELINE.md]
+      notes: >-
+        News list. Hits: DSA investigation, decision, fine, guidance, trusted flagger, dispute body, vetted researcher, DSA Kamer, annual report. Open cases: Roblox (since 30 January 2026).
+    T1-18:
+      tier: T1
+      kind: institutional
+      label: "AP — RSS"
+      url: "https://www.autoriteitpersoonsgegevens.nl/rss.xml"
+      affects: [docs/netherlands.md, docs/gdpr-interplay.md, STATUS.md, TIMELINE.md]
+      notes: >-
+        The AP supervises Articles 26(3), 27 and 28(2). Hits: a DSA investigation, guidance or advice.
+    T1-19:
+      tier: T1
+      kind: institutional
+      label: "Commission — planned acts and calls for evidence on the DSA (Have your say)"
+      url: "https://ec.europa.eu/info/law/better-regulation/brpapi/searchInitiatives?text=digital%20services%20act&page=0&size=20&language=EN"
+      affects: [docs/pipeline.md, STATUS.md, TIMELINE.md]
+      notes: >-
+        JSON; list in initiativeResultDtoPage.content. Detection per initiative id plus stage plus feedbackEndDate. Keep only initiatives on the DSA. Known: 20037 evaluation, 19419 guidelines on advertising repositories, 19916 delegated regulation on Article 40(1) (planned, no draft yet).
+    T1-20:
+      tier: T1
+      kind: institutional
+      label: "EDPS — opinions"
+      url: "https://www.edps.europa.eu/our-work/search-publications/our-work-by-type/opinions_en"
+      affects: [docs/gdpr-interplay.md, docs/provisions/minors.md, extracts/edpb/, STATUS.md, TIMELINE.md]
+      notes: >-
+        Newest opinions. Hits: opinions on proposals that touch the DSA (Kids Act, Digital Fairness Act, consumer cooperation) or on the DSA itself. Expected: the Digital Fairness Act.
+    # --- Tier 2: stakeholder / analysis -------------------------------------
     T2-01:
       tier: T2
       kind: stakeholder
-      label: "noyb — RSS"
-      url: "https://noyb.eu/en/rss"
-      affects: [docs/stakeholders.md, docs/fault-lines.md]
+      label: "DSA Observatory (University of Amsterdam) — RSS"
+      url: "https://dsa-observatory.eu/feed/"
+      affects: [docs/stakeholders.md, docs/fault-lines.md, docs/enforcement.md]
+      notes: >-
+        Analysis, also of national court cases. A lead, never a source for a legal claim: check it in the primary document.
     T2-02:
       tier: T2
       kind: stakeholder
-      label: "EDRi — feed"
-      url: "https://edri.org/feed/"
+      label: "Eunews — search on the DSA"
+      url: "https://www.eunews.it/en/?s=digital+services+act"
       affects: [docs/stakeholders.md, docs/fault-lines.md]
-    # KEEP for any file: unlike the example sources above, this one is
-    # file-agnostic. Consilium's meeting/main-results pages serve a
-    # browser-check page to curl, so a tracker cannot poll Council outcomes
-    # directly — this feed mirrors them (e.g. TTE/Telecom Council "main
-    # results"). Filter on your file's keywords; treat a match on the lead
-    # Council formation as Tier-1-grade signal.
-    T2-03:
-      tier: T2
-      kind: stakeholder
-      label: "INSIGHT EU MONITORING — RSS"
-      url: "https://ieu-monitoring.com/feed/"
-      affects: [STATUS.md, TIMELINE.md, docs/institutional-positions.md]
-    # --- Tier 3: Bluesky watchlist -----------------------------------------
-    T3-02:
-      tier: T3
-      kind: social
-      label: "Bluesky — noyb.eu"
-      handle: "noyb.eu"
-      did: "did:plc:6tig4nnvqut4jhyxmvqbxbag"
-      affects: [docs/stakeholders.md, docs/fault-lines.md]
+      notes: >-
+        Press. A lead, never a source for a legal claim: check it in the primary document.

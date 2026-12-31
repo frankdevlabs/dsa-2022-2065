@@ -192,7 +192,7 @@ def classify(issue: dict, watchlist: dict) -> dict:
         out["type"] = "institutional"
         out["playbook"] = "institutional"
         # Council-text sources route to the transcription-heavy variant.
-        if code in ("T1-08", "T1-09") or "council" in labels:
+        if "council" in labels:
             out["playbook"] = "council-text"
     return out
 

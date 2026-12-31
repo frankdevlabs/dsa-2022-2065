@@ -1,14 +1,10 @@
 # Document register — the SINGLE source of truth for every official document on the file.
 # sources/README.md is its *rendered* table (edit this YAML, then mirror the table; never the table alone).
 #
-# TEMPLATE NOTE: the rows below are EXAMPLE entries from the reference file 2025/0360 (COD),
-# kept to show the schema and every field in use. Replace them with your file's documents
-# (use the `register-document` skill — it appends here and renders sources/README.md).
-#
 # Field reference:
-#   id            stable institutional id (COM-…, ST-…, WK-…, CM-…, OEIL-…, EDPB-EDPS-…, ECB-…, EESC-…)
+#   id            stable institutional id (REG-…, DR-…, IR-…, EDPB-…, DEC-…, T-…)
 #   title         quoted descriptive title
-#   body          institution: Commission | Council | Parliament | EDPB-EDPS | ECB | EESC | <Member State> | …
+#   body          institution: Commission | Council | Parliament | EESC | CoR | <Member State> | …
 #   date          ISO YYYY-MM-DD
 #   limite        bool — true for Council LIMITE documents
 #   url           authoritative URL (also: celex)
@@ -18,55 +14,522 @@
 #   local / local_cover / local_annex / local_init / local_add1…  committed file path(s)
 #   access        omit = fully public; else cite-only | screenshot-only | not-public |
 #                 public-released | public-via-register | public-via-journalist | public-via-national-parliament
-#   lead_source   credit for a Tier-2/3/external lead that surfaced the doc (name+handle, watchlist
-#                 code, tip URL+date) — set when a register run was triggered by a tip, not a Tier-1 feed
+#   lead_source   (`>-` block, optional) credit the lead that surfaced the document when it reached the
+#                 repo via something other than its own institutional feed (e.g. a T3 Bluesky tip): who/what
+#                 flagged it, the watchlist code, the tip URL + date, one clause on why it counts as the lead
 #   leading_service / mandatory_consultees / notes   prose context (notes is a `>-` block)
 
 documents:
-  - id: COM-2025-837
-    title: "Digital Omnibus — proposal for a Regulation (digital simplification: GDPR, ePrivacy, P2B, cyber)"
+  - id: REG-2022-2065
+    title: "Regulation (EU) 2022/2065 — Digital Services Act"
+    body: Parliament and Council
+    date: 2022-10-19
+    limite: false
+    url: http://data.europa.eu/eli/reg/2022/2065/oj
+    celex: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022R2065
+    local: sources/adopted/REG-2022-2065_dsa_2022-10-19.pdf
+    notes: >-
+      OJ L 277, 27 October 2022, p. 1. 93 articles, 156 recitals. In force 16 November 2022, applies from 17 February 2024. Twelve corrigenda, none for the English or Dutch text. Text per subject in extracts/adopted/.
+  - id: DIR-2000-31
+    title: "Directive 2000/31/EC — e-Commerce Directive"
+    body: Parliament and Council
+    date: 2000-06-08
+    limite: false
+    url: http://data.europa.eu/eli/dir/2000/31/oj
+    celex: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32000L0031
+    local: sources/adopted/DIR-2000-31_e-commerce_2000-06-08.pdf
+    notes: >-
+      OJ L 178, 17 July 2000, p. 1. Articles 12 to 15 were deleted by Article 89 of the DSA.
+  - id: DR-2023-1127
+    title: "Delegated Regulation (EU) 2023/1127 — supervisory fees"
     body: Commission
+    date: 2023-03-02
+    limite: false
+    url: http://data.europa.eu/eli/reg_del/2023/1127/oj
+    celex: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R1127
+    local: sources/implementation/DR-2023-1127_supervisory-fees_2023-03-02.pdf
+  - id: IR-2023-1201
+    title: "Implementing Regulation (EU) 2023/1201 — conduct of proceedings"
+    body: Commission
+    date: 2023-06-21
+    limite: false
+    url: http://data.europa.eu/eli/reg_impl/2023/1201/oj
+    celex: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R1201
+    local: sources/implementation/IR-2023-1201_proceedings_2023-06-21.pdf
+  - id: DR-2024-436
+    title: "Delegated Regulation (EU) 2024/436 — independent audits"
+    body: Commission
+    date: 2023-10-20
+    limite: false
+    url: http://data.europa.eu/eli/reg_del/2024/436/oj
+    celex: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R0436
+    local: sources/implementation/DR-2024-436_audits_2023-10-20.pdf
+  - id: IR-2024-607
+    title: "Implementing Regulation (EU) 2024/607 — information sharing system (AGORA)"
+    body: Commission
+    date: 2024-02-15
+    limite: false
+    url: http://data.europa.eu/eli/reg_impl/2024/607/oj
+    celex: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R0607
+    local: sources/implementation/IR-2024-607_information-sharing-system_2024-02-15.pdf
+  - id: IR-2024-2835
+    title: "Implementing Regulation (EU) 2024/2835 — templates for transparency reports"
+    body: Commission
+    date: 2024-11-04
+    limite: false
+    url: http://data.europa.eu/eli/reg_impl/2024/2835/oj
+    celex: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R2835
+    local: sources/implementation/IR-2024-2835_transparency-templates_2024-11-04.pdf
+  - id: DR-2025-2050
+    title: "Delegated Regulation (EU) 2025/2050 — data access for researchers"
+    body: Commission
+    date: 2025-07-01
+    limite: false
+    url: http://data.europa.eu/eli/reg_del/2025/2050/oj
+    celex: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025R2050
+    local: sources/implementation/DR-2025-2050_data-access_2025-07-01.pdf
+  - id: C-2024-3014
+    title: "Guidelines on systemic risks for electoral processes (Article 35)"
+    body: Commission
+    date: 2024-04-26
+    limite: false
+    url: http://data.europa.eu/eli/C/2024/3014/oj
+    celex: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52024XC03014
+    local: sources/guidelines/C-2024-3014_elections_2024-04-26.pdf
+    notes: >-
+      In force until the revised version is adopted (DRAFT-ELECTIONS-2026).
+  - id: DRAFT-ELECTIONS-2026
+    title: "Draft revised guidelines on systemic risks for electoral processes"
+    body: Commission
+    date: 2026-11-10
+    limite: false
+    url: https://digital-strategy.ec.europa.eu/en/consultations/targeted-consultation-draft-revised-election-guidelines-under-digital-services-act-dsa
+    local: sources/guidelines/DRAFT-2026-11-10_elections-revised.pdf
+    notes: >-
+      Draft of DG CONNECT for the targeted consultation. The cover says 10 to 23 November; the consultation page says the deadline was extended to 1 December 2026.
+  - id: C-2025-5519
+    title: "Guidelines on the protection of minors (Article 28)"
+    body: Commission
+    date: 2025-10-10
+    limite: false
+    url: http://data.europa.eu/eli/C/2025/5519/oj
+    celex: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025XC05519
+    local: sources/guidelines/C-2025-5519_minors_2025-10-10.pdf
+  - id: C-2026-9129
+    title: "Guidelines on trusted flaggers (Article 22)"
+    body: Commission
+    date: 2026-12-16
+    limite: false
+    url: https://digital-strategy.ec.europa.eu/en/policies/trusted-flaggers-under-dsa
+    local: sources/guidelines/C-2026-9129_trusted-flaggers_2026-12-16.pdf
+    notes: >-
+      C(2026) 9129 final. Targeted consultation from 29 May to 10 July 2026.
+  - id: CFE-AD-REPOSITORIES-2026
+    title: "Call for evidence on guidelines for advertising repositories (Article 39(3))"
+    body: Commission
+    date: 2026-11-04
+    limite: false
+    url: https://digital-strategy.ec.europa.eu/en/consultations/call-evidence-advertising-repositories
+    notes: >-
+      Closed on 9 December 2026 after an extension from 2 December. Consultation on a draft in 2027, publication planned for the second quarter of 2028.
+  - id: CFE-EVALUATION-2026
+    title: "Call for evidence on the evaluation of the DSA (Article 91(2))"
+    body: Commission
+    date: 2026-12-04
+    limite: false
+    url: https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/20037_en
+    notes: >-
+      Open until 22 January 2027.
+  - id: COM-2025-708
+    title: "Report on the scope of Article 33 and the interaction with other legal acts (Article 91(1))"
+    body: Commission
+    date: 2025-11-17
+    limite: false
+    url: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0708
+    celex: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0708
+    local: sources/commission/COM-2025-708_interplay-report_2025-11-17.pdf
+    notes: >-
+      With staff working document SWD(2025) 368.
+  - id: COM-2026-147
+    title: "Annual report on costs and supervisory fees in 2025 (Article 43(7))"
+    body: Commission
+    date: 2026-03-31
+    limite: false
+    url: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026DC0147
+    celex: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026DC0147
+    local: sources/commission/COM-2026-147_supervisory-fee-report_2026-03-31.pdf
+  - id: C-2026-5181
+    title: "List of designated very large online platforms and search engines (Article 33(6))"
+    body: Commission
+    date: 2026-10-06
+    limite: false
+    url: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026XC05181
+    celex: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026XC05181
+  - id: CODE-HATE-SPEECH
+    title: "Code of conduct on countering illegal hate speech online + (Article 45)"
+    body: Commission and Board
+    date: 2025-01-20
+    limite: false
+    url: https://digital-strategy.ec.europa.eu/en/policies/dsa-codes-conduct
+    notes: >-
+      Integrated into the DSA framework on 20 January 2025.
+  - id: CODE-DISINFORMATION
+    title: "Code of conduct on disinformation (Article 45)"
+    body: Commission and Board
+    date: 2025-02-13
+    limite: false
+    url: https://digital-strategy.ec.europa.eu/en/policies/dsa-codes-conduct
+    notes: >-
+      Endorsed on 13 February 2025.
+  - id: INIT-19916
+    title: "Planned delegated regulation on data access for authorities (Article 40(1))"
+    body: Commission
+    date: 2026-12-01
+    limite: false
+    url: https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/19916_en
+    notes: >-
+      Announced; no draft yet.
+  - id: EDPB-GL-3-2025
+    title: "Guidelines 3/2025 on the interplay between the DSA and the GDPR, version 2.0 (final)"
+    body: EDPB
+    date: 2026-09-17
+    limite: false
+    url: https://www.edpb.europa.eu/documents/guideline/guidelines-32025-on-the-interplay-between-the-dsa-and-the-gdpr_en
+    local: sources/edpb-edps/GL-3-2025_dsa-gdpr-v2_2026-09-17.pdf
+  - id: EDPB-GL-3-2025-V1
+    title: "Guidelines 3/2025, version 1.1 for consultation"
+    body: EDPB
+    date: 2025-09-11
+    limite: false
+    url: https://www.edpb.europa.eu/documents/guideline/guidelines-32025-on-the-interplay-between-the-dsa-and-the-gdpr_en
+    local: sources/edpb-edps/GL-3-2025_dsa-gdpr-v1_2025-09-11.pdf
+    notes: >-
+      Consultation from 12 September to 31 October 2025.
+  - id: EDPB-GL-3-2025-REPORT
+    title: "Report on the public consultation on Guidelines 3/2025"
+    body: EDPB
+    date: 2026-09-17
+    limite: false
+    url: https://www.edpb.europa.eu/documents/guideline/guidelines-32025-on-the-interplay-between-the-dsa-and-the-gdpr_en
+    local: sources/edpb-edps/GL-3-2025_consultation-report_2026-09-17.pdf
+  - id: EDPB-LET-2026-11-12
+    title: "Letter to the Commission on a legal basis for sharing information between regulators"
+    body: EDPB
+    date: 2026-11-12
+    limite: false
+    url: https://www.edpb.europa.eu/documents/edpb-correspondence/edpb-letter-to-the-european-commission-on-the-need-for-a-legal-basis_en
+    local: sources/edpb-edps/LET-2026-11-12_cross-regulatory-legal-basis.pdf
+  - id: EDPB-TPL-2026-12-02
+    title: "Template for cross-regulatory cooperation agreements"
+    body: EDPB
+    date: 2026-12-02
+    limite: false
+    url: https://www.edpb.europa.eu/documents/other-guidance/template-for-cross-regulatory-cooperation-agreements-0_en
+    local: sources/edpb-edps/TPL-2026-12-02_cooperation-agreement.docx
+  - id: EDPS-OP-36-2026
+    title: "EDPS Opinion 36/2026 on the proposal for an EU Kids Act"
+    body: EDPS
+    date: 2026-11-12
+    limite: false
+    url: https://www.edps.europa.eu/system/files/2026-11/2026-11-12_opinion_eu_kids_act_en.pdf
+    local: sources/edpb-edps/EDPS-OP-36-2026_kids-act_2026-11-12.pdf
+    notes: >-
+      In scope only where it concerns a DSA article.
+  - id: EBDS-WP-2027
+    title: "Annual work plan 2027"
+    body: Board
+    date: 2026-11-19
+    limite: false
+    url: https://ec.europa.eu/newsroom/dae/redirection/document/135359
+    local: sources/board/EBDS-WP-2027_work-plan.pdf
+    notes: >-
+      Adopted at the 21st meeting.
+  - id: EBDS-PRESS-21
+    title: "Press statement after the 21st meeting"
+    body: Board
+    date: 2026-11-19
+    limite: false
+    url: https://digital-strategy.ec.europa.eu/en/news/press-statement-european-board-digital-services-following-its-21st-meeting
+  - id: EBDS-RISK-REPORT-1
+    title: "First report on systemic risks and mitigation measures (Article 35(2))"
+    body: Board
+    date: 2025-11-18
+    limite: false
+    url: https://ec.europa.eu/newsroom/dae/redirection/document/121707
+    local: sources/board/EBDS-RISK-REPORT-1_systemic-risks_2025-11-18.pdf
+  - id: ST-16414-2026
+    title: "Information from France and Spain on the revised election guidelines"
+    body: Council
+    date: 2026-11-27
+    limite: false
+    url: https://data.consilium.europa.eu/doc/document/ST-16414-2026-INIT/en/pdf
+    local: sources/council/ST-16414-2026_elections-guidelines-note_2026-11-27.pdf
+    notes: >-
+      For the Council of 1 December 2026; supported by Denmark, Estonia and Germany.
+  - id: DEC-X-2025
+    title: "Decision on X (DSA.100101, 100102, 100103): fine of EUR 120 million"
+    body: Commission
+    date: 2025-12-05
+    limite: false
+    url: https://ec.europa.eu/newsroom/dae/redirection/document/128762
+    local: sources/enforcement/DEC-2025-12-05_x_dsa-100101-100103.pdf
+    notes: >-
+      C(2025) 8630 final.
+  - id: DEC-TEMU-2026
+    title: "Decision on Temu (DSA.100137): fine of EUR 200 million"
+    body: Commission
+    date: 2026-05-28
+    limite: false
+    url: https://ec.europa.eu/newsroom/dae/redirection/document/133603
+    local: sources/enforcement/DEC-2026-05-28_temu_dsa-100137.pdf
+  - id: IP-26-1654
+    title: "Press release: fine of EUR 550 million for AliExpress (DSA.100117)"
+    body: Commission
+    date: 2026-07-20
+    limite: false
+    url: https://ec.europa.eu/commission/presscorner/detail/en/ip_26_1654
+    notes: >-
+      C(2026) 5223 final; the decision itself was not public on 31 December 2026.
+  - id: IP-26-2854
+    title: "Press release: fine of EUR 1.91 billion for TikTok"
+    body: Commission
+    date: 2026-12-17
+    limite: false
+    url: https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854
+    notes: >-
+      The decision itself was not public on 31 December 2026.
+  - id: DSA-SUPERVISION-TABLE
+    title: "Table of designated services and enforcement steps"
+    body: Commission
+    date: 2026-12-17
+    limite: false
+    url: https://digital-strategy.ec.europa.eu/en/policies/list-designated-vlops-and-vloses
+    notes: >-
+      Live page; the date is that of the last update used here.
+  - id: T-348-23
+    title: "Zalando v Commission — designation"
+    body: General Court
+    date: 2025-09-03
+    limite: false
+    url: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62023TJ0348
+    celex: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62023TJ0348
+    notes: >-
+      Dismissed. Appeal C-724/25 P.
+  - id: T-55-24
+    title: "Meta Platforms Ireland v Commission — supervisory fee 2023"
+    body: General Court
+    date: 2025-09-10
+    limite: false
+    url: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62024TJ0055
+    celex: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62024TJ0055
+    notes: >-
+      Decision annulled. Appeal C-744/25 P.
+  - id: T-58-24
+    title: "TikTok Technology v Commission — supervisory fee 2023"
+    body: General Court
+    date: 2025-09-10
+    limite: false
+    url: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62024TJ0058
+    celex: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62024TJ0058
+    notes: >-
+      Decision annulled. Appeal C-745/25 P.
+  - id: T-367-23
+    title: "Amazon EU v Commission — designation"
+    body: General Court
     date: 2025-11-19
     limite: false
-    url: https://eur-lex.europa.eu/procedure/EN/2025_360
-    celex: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025PC0837
-    local: sources/commission/COM-2025-837_proposal_2025-11-19.docx
-    local_annex: sources/commission/COM-2025-837_annex1-correlation-tables_2025-11-19.docx
-    leading_service: "Lead service DG CNECT; political leads EVP Virkkunen and Commissioner McGrath."
-    mandatory_consultees: European Committee of the Regions, European Central Bank, European Economic and Social Committee
+    url: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62023TJ0367
+    celex: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62023TJ0367
     notes: >-
-      EXAMPLE row. The proposal this reference repo tracks. Accompanied by SWD(2025) 836; base-text
-      operative extracts in extracts/commission/. Annex I = correlation tables.
-
-  - id: EDPB-EDPS-JO-2-2026
-    title: "EDPB–EDPS Joint Opinion 2/2026 on the Digital Omnibus"
-    body: EDPB-EDPS
-    date: 2026-02-10
+      Dismissed. Appeals C-40/26 P and C-47/26 P.
+  - id: C-492-23
+    title: "Russmedia Digital — marketplace as controller under the GDPR"
+    body: Court of Justice
+    date: 2025-12-02
     limite: false
-    url: https://www.edpb.europa.eu/our-work-tools/our-documents/edpbedps-joint-opinion/edpb-edps-joint-opinion-22026-proposal_en
-    local: sources/edpb-edps/EDPB-EDPS-JO-2-2026_opinion_2026-02-10.pdf
-    notes: >-
-      EXAMPLE row (advisory-body opinion). Digest: docs/advisory/edpb-edps-jo-2-2026.md.
-
-  - id: ST-9547-2026
-    title: "Presidency revised compromise text (GDPR, ePrivacy, cookies, P2B, cyber)"
-    body: Council
-    date: 2026-05-21
-    limite: true
-    access: public-via-national-parliament
-    register: https://data.consilium.europa.eu/doc/document/ST-9547-2026-INIT/en/pdf   # 404 until released
-    national_parliament: https://www.parlament.gv.at/gegenstand/XXVIII/EU/73322
-    local: sources/council/ST-9547-2026_council-presidency-compromise_2026-05-21.pdf
-    notes: >-
-      EXAMPLE row (Council LIMITE compromise text). Operative text in extracts/council/ (the shipped
-      example set). Shows the LIMITE provenance fields (register + national_parliament + access).
-
-  - id: OEIL-2025-0360
-    title: "Procedure file 2025/0360(COD) — Simplification of the digital legislative framework"
-    body: Parliament
-    date: 2026-01-19
+    url: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62023CJ0492
+    celex: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62023CJ0492
+  - id: C-188-24
+    title: "WebGroup Czech Republic and Coyote System (C-188/24 and C-190/24) — age verification and country of origin"
+    body: Court of Justice
+    date: 2026-06-16
     limite: false
-    url: https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0360(COD)
+    url: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62024CJ0188
+    celex: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62024CJ0188
+  - id: T-203-24
+    title: "Zalando v Commission — access to documents"
+    body: General Court
+    date: 2026-10-07
+    limite: false
+    url: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62024TJ0203
+    celex: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62024TJ0203
     notes: >-
-      EXAMPLE row (Parliament procedure file — link-only, no committed file). Joint committee
-      responsible (Rule 59): ITRE + LIBE; opinions JURI + IMCO.
+      Dismissed. About access to documents, not about the DSA itself. Not available in English.
+  - id: T-134-24
+    title: "Technius (Stripchat) v Commission — designation"
+    body: General Court
+    date: 2026-10-14
+    limite: false
+    url: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62024TJ0134
+    celex: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62024TJ0134
+    notes: >-
+      Dismissed.
+  - id: C-47-25
+    title: "Apple Distribution International — app store and loot boxes (request)"
+    body: Court of Justice
+    date: 2025-01-24
+    limite: false
+    url: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62025CN0047
+    celex: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62025CN0047
+    notes: >-
+      Pending. Text in extracts/court/CJEU_pending-cases.md.
+  - id: C-474-25
+    title: "Medienanstalt Berlin-Brandenburg — national rules on news selection (request)"
+    body: Court of Justice
+    date: 2025-07-16
+    limite: false
+    url: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62025CN0474
+    celex: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62025CN0474
+    notes: >-
+      Pending. Text in extracts/court/CJEU_pending-cases.md.
+  - id: C-534-25
+    title: "Cloudflare — content delivery network and copyright (request)"
+    body: Court of Justice
+    date: 2025-08-06
+    limite: false
+    url: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62025CN0534
+    celex: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62025CN0534
+    notes: >-
+      Pending. Text in extracts/court/CJEU_pending-cases.md.
+  - id: C-841-25
+    title: "Commission v Spain — powers and penalties"
+    body: Court of Justice
+    date: 2025-12-17
+    limite: false
+    url: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62025CN0841
+    celex: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62025CN0841
+    notes: >-
+      Pending. Text in extracts/court/CJEU_pending-cases.md.
+  - id: C-58-26
+    title: "Commission v Portugal — powers and penalties"
+    body: Court of Justice
+    date: 2026-02-04
+    limite: false
+    url: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62026CN0058
+    celex: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62026CN0058
+    notes: >-
+      Pending. Text in extracts/court/CJEU_pending-cases.md.
+  - id: C-59-26
+    title: "Commission v Poland — coordinator, powers and penalties"
+    body: Court of Justice
+    date: 2026-02-05
+    limite: false
+    url: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62026CN0059
+    celex: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62026CN0059
+    notes: >-
+      Pending. Text in extracts/court/CJEU_pending-cases.md.
+  - id: C-168-26
+    title: "Commission v Czech Republic — powers and penalties"
+    body: Court of Justice
+    date: 2026-03-04
+    limite: false
+    url: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62026CN0168
+    celex: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62026CN0168
+    notes: >-
+      Pending. Text in extracts/court/CJEU_pending-cases.md.
+  - id: COM-2026-681
+    title: "Proposal for an EU Kids Act"
+    body: Commission
+    date: 2026-09-17
+    limite: false
+    url: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC0681
+    celex: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC0681
+    local: sources/proposals/COM-2026-681_eu-kids-act_2026-09-17.pdf
+    notes: >-
+      Procedure 2026/0286 (COD). In scope only for the articles that touch the DSA.
+  - id: COM-2026-1100
+    title: "Proposal for a Digital Fairness Act"
+    body: Commission
+    date: 2026-11-11
+    limite: false
+    url: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC1100
+    celex: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC1100
+    notes: >-
+      Procedure 2026/0356 (COD). In scope only for the articles that touch the DSA.
+  - id: COM-2026-1184
+    title: "Proposal for a European Product Act"
+    body: Commission
+    date: 2026-12-10
+    limite: false
+    url: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC1184
+    celex: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC1184
+    notes: >-
+      Procedure 2026/0390 (COD); own tracker in european-product-act-2026-0390. In scope only for Articles 19 and 20.
+  - id: COM-2026-1162
+    title: "Proposal for a Circular Economy Act"
+    body: Commission
+    date: 2026-12-15
+    limite: false
+    url: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC1162
+    celex: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC1162
+    notes: >-
+      Procedure 2026/0399 (COD). In scope only for Articles 22 and 43(4).
+  - id: BWBR0050739
+    title: "Uitvoeringswet digitaledienstenverordening, version of 1 November 2026"
+    body: Netherlands
+    date: 2026-11-01
+    limite: false
+    url: https://wetten.overheid.nl/BWBR0050739/2026-11-01
+    notes: >-
+      Staatsblad 2025, 21; bill 36531. In force since 4 February 2025.
+  - id: STB-2026-231
+    title: "Act on the regulation on short-term rental: adds supervision by the ACM"
+    body: Netherlands
+    date: 2026-07-08
+    limite: false
+    url: https://zoek.officielebekendmakingen.nl/stb-2026-231.html
+    notes: >-
+      Bill 36904. In force on 1 November 2026 (Staatsblad 2026, 331).
+  - id: KST-37048-2
+    title: "Bill on textile and shoe waste (Directive (EU) 2025/1892): new Article 2.10 of the Uitvoeringswet"
+    body: Netherlands
+    date: 2026-10-26
+    limite: false
+    url: https://zoek.officielebekendmakingen.nl/kst-37048-2.html
+  - id: AP-2026-022258
+    title: "AP: test of the draft amendment of the Uitvoeringswet"
+    body: AP (Netherlands)
+    date: 2026-07-21
+    limite: false
+    url: https://www.autoriteitpersoonsgegevens.nl/system/files?file=2026-07%2F20260721+Wetgevingstoets+Wijziging+Uitvoeringswet+digitaledienstenverordening.pdf
+    local: sources/member-states/AP-2026-022258_uitvoeringswet-dsa_2026-07-21.pdf
+  - id: ACM-UIT-1122221
+    title: "ACM: test of the draft amendment of the Uitvoeringswet"
+    body: ACM (Netherlands)
+    date: 2026-10-02
+    limite: false
+    url: https://www.acm.nl/nl/publicaties/uht-acm-op-wijziging-uitvoeringswet-digitaledienstenverordening/dsa
+    local: sources/member-states/ACM-UIT-1122221_uht-uitvoeringswet_2026-10-02.pdf
+    notes: >-
+      Published on 20 October 2026.
+  - id: ACM-DSA-2025
+    title: "ACM: DSA annual report 2025 (Article 55)"
+    body: ACM (Netherlands)
+    date: 2026-06-22
+    limite: false
+    url: https://www.acm.nl/system/files/documents/dsa-jaarverslag-2025.pdf
+    local: sources/member-states/ACM_dsa-jaarverslag-2025.pdf
+    notes: >-
+      The report has no date; 22 June 2026 is the date of the file.
+  - id: ACM-SNAPCHAT-2025
+    title: "ACM: investigation into Snapchat"
+    body: ACM (Netherlands)
+    date: 2025-09-09
+    limite: false
+    url: https://www.acm.nl/nl/publicaties/acm-start-dsa-onderzoek-naar-snapchat-vanwege-illegale-handel-vapes-aan-minderjarigen
+  - id: ACM-ROBLOX-2026
+    title: "ACM: investigation into Roblox"
+    body: ACM (Netherlands)
+    date: 2026-01-30
+    limite: false
+    url: https://www.acm.nl/nl/publicaties/acm-start-onderzoek-naar-roblox-verband-met-risicos-minderjarigen

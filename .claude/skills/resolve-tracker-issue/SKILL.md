@@ -55,9 +55,9 @@ The entry point is the `/tracker-issue` command (or invoke this skill directly).
    **close the issue as not-relevant** — do not edit the repo.
    - **Scope tie-breaker for EP committee docs.** A committee may opine on *both* sibling files; a
      PE-number can be mis-attributed by a listing-page summary. Confirm the **interinstitutional
-     reference on the document itself** matches **this** file (`tracker.yaml` `file_id`), not a
-     `keep_apart` sibling, and confirm the **rapporteur** (the same committee can have a different
-     rapporteur on each sibling file). Cross-check OEIL for *both* files before deciding scope.
+     reference on the document itself** matches a file this repo follows. The DSA itself (`2020/0361 (COD)`) is adopted, so there is no live EP file of its own. Of the
+     EU Kids Act `2026/0286 (COD)`, the Digital Fairness Act `2026/0356 (COD)`, the European Product Act `2026/0390 (COD)` and the Circular
+     Economy Act `2026/0399 (COD)` only provisions that touch a DSA article are in scope. Everything else in those files is `keep_apart`.
    - **Tier-3 can carry Tier-1 substance — upgrade the playbook.** The flagged source's tier sets
      priority, not the *type* of integration. If a Tier-2/Tier-3 item (NGO/media/Bluesky) surfaces a
      **primary institutional document** (a Council text, an EP committee opinion/report/amendments, an
@@ -84,17 +84,16 @@ The entry point is the `/tracker-issue` command (or invoke this skill directly).
 ### `institutional` — Tier-1 procedural / advisory hit
 Decide whether the change is **substantive** (a real procedural step or position) or
 **noise** (rotating widget, transparency-meeting log, unchanged re-publish — common for
-T1-05/06/07). If substantive:
+T1-02 to T1-06). If substantive:
 - New procedural fact (committee referral, rapporteur, vote, meeting date) → update the
   relevant institution field (and **Next milestones**) in `STATUS.md` and add a sourced
   row to `TIMELINE.md`.
-- New advisory output (EDPB/EDPS, ECB, EESC) → update the matching `docs/advisory/*.md`
-  and `docs/institutional-positions.md`; register the document in `data/documents.yaml`
+- New advisory output (EDPB/EDPS, ECB, EESC) → update `docs/institutional-positions.md`; register the document in `data/documents.yaml`
   (then regenerate the `sources/README.md` table) if it is a new committed document.
 - Always check `STATUS.md`'s "What changed" table (full version: `docs/what-changed.md`) before asserting a
   feature of the proposal — several widely-reported features were deleted/moved.
 
-### `council-text` — Tier-1 Council source (T1-08/T1-09), highest priority
+### `council-text` — Tier-1 Council source (label `council`), highest priority
 A new ST LIMITE compromise text is the heaviest case:
 - Register the document in `data/documents.yaml`; update `sources/README.md`.
 - **Hand off transcription to the `transcribe-council-extract` skill** — do not transcribe
@@ -128,7 +127,7 @@ because the watchlist's EP coverage is thin.
 ### `stakeholder-social` — Tier-2 NGO/media/law-firm or Tier-3 Bluesky
 Judge whether the item is a substantive position/analysis or just commentary:
 - Substantive → add/extend an entry in `docs/stakeholders.md` (and `docs/fault-lines.md`
-  for noyb/EDRi positions; `docs/member-state-positions.md` for national-DPA / NL items),
+  for contested points; `docs/netherlands.md` for RDI / NCSC / RvA items),
   cross-linking the relevant `docs/provisions/*`.
 - Pure commentary / off-topic → recommend closing the issue; no repo edit.
 
@@ -136,7 +135,7 @@ Judge whether the item is a substantive position/analysis or just commentary:
 national-government **position letter** (e.g. a Dutch *Kamerbrief*), a **BNC-fiche**, or a **non-paper**
 that states a Member State's *own* stance / negotiating line on the file is a **primary source**, not
 reportage — register it in `data/documents.yaml` and commit it under `sources/member-states/`, then
-route the substance to `docs/member-state-positions.md`. These are almost always fetchable
+route the substance to `docs/netherlands.md`. These are almost always fetchable
 (officielebekendmakingen.nl / tweedekamer.nl downloads, no WAF). Distinguish from **procedural
 reportage** — parliamentary *debate reports*, another institution's *reaction/cover letter*, meeting
 minutes — which stays analysis-layer (TIMELINE + positions, cited by URL).

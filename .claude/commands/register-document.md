@@ -14,8 +14,8 @@ Rules:
   text won't extract), pick the `sources/<folder>` by `body` and commit the file with the
   `<ID>_<slug>_<ISO-date>.<ext>` convention, append the `data/documents.yaml` entry, render the
   `sources/README.md` row, then route the substance to `TIMELINE.md` / `STATUS.md` and the right
-  `docs/` page (`docs/member-state-positions.md` for national positions, `docs/advisory/*` for
-  EDPB-EDPS/ECB/EESC, `docs/stakeholders.md` for NGO/industry).
+  `docs/` page (`docs/netherlands.md` for Dutch documents, `docs/institutional-positions.md` for
+  ENISA/EESC and other bodies, `docs/stakeholders.md` for NGO/industry).
 - A full Council compromise text → register here, then hand transcription to the
   **transcribe-council-extract** skill (do not transcribe operative text in this skill).
 - Always run `python3 .claude/skills/transcribe-council-extract/linkcheck.py .` (must end "0 broken")
