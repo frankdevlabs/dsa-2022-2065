@@ -2,7 +2,7 @@
 
 The European Data Protection Board (EDPB) explains the relation between the two laws in **[Guidelines 3/2025](https://www.edpb.europa.eu/documents/guideline/guidelines-32025-on-the-interplay-between-the-dsa-and-the-gdpr_en)**, final since **17 September 2026**. In short: both laws apply side by side, and a duty in the DSA does not replace a legal basis in the GDPR.
 
-**Texts:** [final version](../extracts/edpb/GL-3-2025_dsa-gdpr_v2.md) · [what changed since the draft](../extracts/edpb/GL-3-2025_changes-v1-v2.md) · [consultation report](https://www.edpb.europa.eu/documents/guideline/guidelines-32025-on-the-interplay-between-the-dsa-and-the-gdpr_en)
+**Texts:** [final version](../extracts/edpb/GL-3-2025_dsa-gdpr_v2.md) · [what changed since the draft](../extracts/edpb/GL-3-2025_changes-v1-v2.md) · [consultation report](https://www.edpb.europa.eu/documents/guideline/guidelines-32025-on-the-interplay-between-the-dsa-and-the-gdpr_en) · [plain-language summary](../sources/edpb-edps/GL-3-2025_at-a-glance_2026-12-01.pdf)
 
 ## Where it stands
 
@@ -112,3 +112,4 @@ DSA authorities that judge a GDPR question must consult the data protection auth
 | 17 September 2026 | Final version |
 | 12 November 2026 | EDPB letter on a legal basis for cooperation; EDPS opinion on the EU Kids Act |
 | 2 December 2026 | Model cooperation agreement |
+| December 2026 | EDPB publishes a plain-language ["at a glance" summary](../sources/edpb-edps/GL-3-2025_at-a-glance_2026-12-01.pdf) of the guidelines (no change to the text) |
