@@ -3,7 +3,7 @@
 # Baseline established 2026-12-31T13:53:43Z (first run). seen_refs / last_seen_hash recorded; no issues opened.
 # Keyed by the T1-*/T2-* source codes in tracker.yaml (watchlist.sources).
 #
-last_run: 2026-12-31T13:53:43Z
+last_run: 2026-12-31T18:50:22Z
 sources:
   T1-01:
     seen_refs:
@@ -61,7 +61,7 @@ sources:
       - "52026IP0163"
       - "52026XC01654"
       - "52026XC05181"
-    last_seen_at: 2026-12-31T13:53:43Z
+    last_seen_at: 2026-12-31T18:50:22Z
   T1-02:
     seen_refs:
       - "52025DC0300"
@@ -159,7 +159,7 @@ sources:
       - "62026TN0536"
       - "62026TN0644"
       - "62026TN0650"
-    last_seen_at: 2026-12-31T13:53:43Z
+    last_seen_at: 2026-12-31T18:50:22Z
   T1-03:
     seen_refs:
       - "25.04.2023: designation ( Commission decision.pdf ; press release )"
@@ -239,7 +239,7 @@ sources:
       - "26.01.2026: Investigation on Grok and X’s recommender systems ( press release )"
       - "15.07.2026: Commission accepts X's action plan ( press release)"
       - "10.07.2024: designation (decision not yet available; press release )"
-    last_seen_at: 2026-12-31T13:53:43Z
+    last_seen_at: 2026-12-31T18:50:22Z
   T1-04:
     seen_refs:
       - "https://digital-strategy.ec.europa.eu/en/consultations/call-evidence-digital-services-act-evaluation"
@@ -252,7 +252,7 @@ sources:
       - "https://digital-strategy.ec.europa.eu/en/news/commission-proposes-quantum-act-and-new-sovereign-tech-equity-fund-strengthen-europes-industrial"
       - "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply"
       - "https://digital-strategy.ec.europa.eu/en/news/european-digital-infrastructure-consortium-launches-today-strengthen-digital-sovereignty-education"
-    last_seen_at: 2026-12-31T13:53:43Z
+    last_seen_at: 2026-12-31T18:50:22Z
   T1-05:
     seen_refs:
       - "/en/consultations/call-evidence-advertising-repositories"
@@ -267,7 +267,7 @@ sources:
       - "/en/consultations/targeted-consultation-draft-revised-election-guidelines-under-digital-services-act-dsa"
       - "/en/consultations/targeted-consultation-safeguarding-eus-data-sovereignty"
       - "/en/consultations/targeted-consultation-support-better-copyright-environment-creativity-and-innovation"
-    last_seen_at: 2026-12-31T13:53:43Z
+    last_seen_at: 2026-12-31T18:50:22Z
   T1-06:
     seen_refs:
       - "/en/library/1-million-genomes-initiative-advancing-european-cooperation-genomic-data-better-health"
@@ -283,14 +283,14 @@ sources:
       - "/en/library/independent-study-impact-age-assurance-fundamental-rights-and-costs-businesses"
       - "/en/library/report-evaluates-manipulation-risks-ai-models"
       - "/en/library/research-real-world-applications-europe-advances-its-virtual-worlds-ambitions-unitedxr-europe-2026"
-    last_seen_at: 2026-12-31T13:53:43Z
+    last_seen_at: 2026-12-31T18:50:22Z
   T1-07:
     seen_refs:
       - "stage:PLANNING_WORKFLOW"
       - "INIT_PLANNED|2026/12/04 10:19:20|None"
       - "CFE_EVL_FC|2026/12/04 10:19:20|2027/01/22 23:59:59"
       - "REPORT|None|None"
-    last_seen_at: 2026-12-31T13:53:43Z
+    last_seen_at: 2026-12-31T18:50:22Z
   T1-08:
     seen_refs:
       - "/en/news/ad-hoc-meeting-european-board-digital-services"
@@ -317,10 +317,10 @@ sources:
       - "/en/news/tenth-meeting-european-board-digital-services"
       - "/en/news/third-meeting-european-board-digital-services"
       - "/en/news/thirteenth-meeting-european-board-digital-services"
-    last_seen_at: 2026-12-31T13:53:43Z
+    last_seen_at: 2026-12-31T18:50:22Z
   T1-09:
-    last_seen_hash: "sha256:88f5a40aca110e299e4887811c2e495dbb04b96c1b5fce12b877db1ec2d33c85"
-    last_seen_at: 2026-12-31T13:53:43Z
+    last_seen_hash: "sha256:cbc87baab3803d2ff63e24c3a2d5629c8eccca59558dea533693573824dfff7e"
+    last_seen_at: 2026-12-31T18:50:22Z
   T1-10:
     seen_refs:
       - "/documents/opinion-of-the-board-art-64/opinion-292026-on-the-draft-decision-of-the-swedish_en"
@@ -333,7 +333,7 @@ sources:
       - "/documents/recommendations/recommendations-12026-on-the-application-for-approval-and-on-the-elements_en"
       - "/documents/reports-statements-and-letters/statement-22026-on-the-first-review-of-the-functioning-of_en"
       - "/documents/statement/statement-32026-on-use-of-other-model-clauses_en"
-    last_seen_at: 2026-12-31T13:53:43Z
+    last_seen_at: 2026-12-31T18:50:22Z
   T1-11:
     seen_refs:
       - "/news/edpb-adopts-opinion-on-processing-of-personal-data-about-criminal-offences-and-approves-french_en"
@@ -352,7 +352,7 @@ sources:
       - "/news/polish-dpa-fines-housing-community-eur-1-155-for-failing-to-notify-data-breach_en"
       - "/news/polish-dpa-fines-lumus-foundation-eur-5-220-for-breach-notification-and-dpo-failures_en"
       - "/news/the-norwegian-data-protection-authority-fines-social-garden-as-for-publishing-personal-data_en"
-    last_seen_at: 2026-12-31T13:53:43Z
+    last_seen_at: 2026-12-31T18:50:22Z
   T1-12:
     seen_refs:
       - "doc:COM(2026)0681"
@@ -375,7 +375,7 @@ sources:
       - "ev:24/11/2026"
       - "ev:25/11/2026"
       - "ev:30/11/2026"
-    last_seen_at: 2026-12-31T13:53:43Z
+    last_seen_at: 2026-12-31T18:50:22Z
   T1-13:
     seen_refs:
       - "doc:COM(2026)1100"
@@ -390,7 +390,7 @@ sources:
       - "ev:12/11/2026"
       - "ev:15/12/2026"
       - "ev:17/11/2026"
-    last_seen_at: 2026-12-31T13:53:43Z
+    last_seen_at: 2026-12-31T18:50:22Z
   T1-14:
     seen_refs:
       - "doc:COM(2025)0837"
@@ -432,7 +432,7 @@ sources:
       - "ev:30/04/2026"
       - "ev:31/03/2026"
       - "ev:72/10/0459"
-    last_seen_at: 2026-12-31T13:53:43Z
+    last_seen_at: 2026-12-31T18:50:22Z
   T1-15:
     seen_refs:
       - "https://zoek.officielebekendmakingen.nl/ah-tk-20252026-1298.html"
@@ -585,14 +585,14 @@ sources:
       - "https://zoek.officielebekendmakingen.nl/stcrt-2026-43371.html"
       - "https://zoek.officielebekendmakingen.nl/stcrt-2026-7337.html"
       - "https://zoek.officielebekendmakingen.nl/stcrt-2026-8053.html"
-    last_seen_at: 2026-12-31T13:53:43Z
+    last_seen_at: 2026-12-31T18:50:22Z
   T1-16:
     seen_refs:
       - "BWBR0050739/2025-02-04/0"
       - "BWBR0050739/2025-05-09/0"
       - "BWBR0050739/2025-09-01/0"
       - "BWBR0050739/2026-11-01/0"
-    last_seen_at: 2026-12-31T13:53:43Z
+    last_seen_at: 2026-12-31T18:50:22Z
   T1-17:
     seen_refs:
       - "/nl/publicaties/acm-breidt-mogelijkheden-flexibel-gebruik-stroomnet-uit"
@@ -605,7 +605,7 @@ sources:
       - "/nl/publicaties/na-onderzoek-acm-stopt-energieleverancier-innova-energie-met-extra-terugleverkosten-voor-huishoudens-met-oude-meter"
       - "/nl/publicaties/tien-grote-webwinkels-nemen-drempels-weg-voor-consumenten-met-beperking-na-traject-met-acm"
       - "/nl/publicaties/webshop-modemerk-janice-past-retourbeleid-aan-na-interventie-acm"
-    last_seen_at: 2026-12-31T13:53:43Z
+    last_seen_at: 2026-12-31T18:50:22Z
   T1-18:
     seen_refs:
       - "https://autoriteitpersoonsgegevens.nl/actueel/ap-ai-versnelt-bijna-onbeheersbaar-tweedeling-samenleving-dreigt"
@@ -618,7 +618,7 @@ sources:
       - "https://autoriteitpersoonsgegevens.nl/actueel/grote-belangstelling-voor-eerste-pilot-grondrechtenbeoordeling-ai-fria"
       - "https://autoriteitpersoonsgegevens.nl/actueel/sven-stevenson/blog-van-gluurbril-naar-hulpbril"
       - "https://autoriteitpersoonsgegevens.nl/actueel/toezichthouders-bieden-begeleiding-bij-innovatieve-ai-ontwikkeling"
-    last_seen_at: 2026-12-31T13:53:43Z
+    last_seen_at: 2026-12-31T18:50:22Z
   T1-19:
     seen_refs:
       - "20037.0|None|None"
@@ -641,7 +641,7 @@ sources:
       - "14753.0|None|None"
       - "14751.0|None|None"
       - "1503.0|None|None"
-    last_seen_at: 2026-12-31T13:53:43Z
+    last_seen_at: 2026-12-31T18:50:22Z
   T1-20:
     seen_refs:
       - "/data-protection/our-work/publications/opinions/2026-11-27-edps-opinion-402026-regulation-management-conservation-and-control-measures-applicable-area-application-southern-indian-ocean-fisheries"
@@ -649,7 +649,7 @@ sources:
       - "/data-protection/our-work/publications/opinions/2026-12-11-edps-opinion-422026-signing-and-conclusion-agreement-between-european-union-and-peru-cooperation-between-europol-and-peruvian-competent"
       - "/data-protection/our-work/publications/opinions/2026-12-19-edps-opinion-432026-regulation-digitalisation-case-management-area-return-readmission-and-reintegration"
       - "/data-protection/our-work/publications/opinions/2026-12-22-opinion-442026-regulation-european-border-and-coast-guard-recast"
-    last_seen_at: 2026-12-31T13:53:43Z
+    last_seen_at: 2026-12-31T18:50:22Z
   T2-01:
     seen_refs:
       - "https://dsa-observatory.eu/2026/06/08/genai-and-the-dsas-systemic-risk-framework/"
@@ -662,7 +662,7 @@ sources:
       - "https://dsa-observatory.eu/2026/10/02/two-stories-of-dsa-data-non-access-from-an-ngo-perspective/"
       - "https://dsa-observatory.eu/2026/12/10/the-digital-fairness-acts-politically-weak-and-conceptually-incoherent-approach-to-addictive-design/"
       - "https://dsa-observatory.eu/2026/12/17/who-gets-priority-under-the-dsa-mapping-trusted-flaggers-and-their-public-record/"
-    last_seen_at: 2026-12-31T13:53:43Z
+    last_seen_at: 2026-12-31T18:50:22Z
   T2-02:
     seen_refs:
       - "https://www.eunews.it/en/2024/02/16/the-compliance-process-is-complete-as-of-tomorrow-the-digital-services-act-will-be-fully-in-force-in-the-eu/"
@@ -689,4 +689,4 @@ sources:
       - "https://www.eunews.it/en/2026/12/10/european-parliament-and-council-reach-agreement-on-the-digital-euro/"
       - "https://www.eunews.it/en/2026/12/10/feature-from-the-streets-of-washington-to-the-factory-in-aurora-how-the-united-states-is-tackling-the-nicotine-challenge/"
       - "https://www.eunews.it/en/2026/12/17/eu-hits-tiktok-with-a-massive-1-91-billion-euro-fine-for-breaching-the-digital-services-act/"
-    last_seen_at: 2026-12-31T13:53:43Z
+    last_seen_at: 2026-12-31T18:50:22Z
