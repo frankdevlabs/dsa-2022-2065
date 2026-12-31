@@ -212,6 +212,15 @@ documents:
     limite: false
     url: https://www.edpb.europa.eu/documents/guideline/guidelines-32025-on-the-interplay-between-the-dsa-and-the-gdpr_en
     local: sources/edpb-edps/GL-3-2025_consultation-report_2026-09-17.pdf
+  - id: EDPB-GL-3-2025-GLANCE
+    title: "Guidelines 3/2025 at a glance: GDPR and DSA — how they interact"
+    body: EDPB
+    date: 2026-12-01
+    limite: false
+    url: https://www.edpb.europa.eu/system/files/2026-12/edpb_guidelines-at-a-glance_gdpr_and_dsa.pdf
+    local: sources/edpb-edps/GL-3-2025_at-a-glance_2026-12-01.pdf
+    notes: >-
+      Three-page plain-language summary of Guidelines 3/2025 (six scenarios plus a "what else to know" box); adds no new position. Self-dated "November 2025 (updated in December 2026)"; the 2026-12 version is the one on the page. Exact day in December 2026 not stated. The underlying guidelines text (EDPB-GL-3-2025, v2) is unchanged.
   - id: EDPB-LET-2026-11-12
     title: "Letter to the Commission on a legal basis for sharing information between regulators"
     body: EDPB

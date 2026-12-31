@@ -128,6 +128,7 @@
 | 2026-11-27 | France and Spain ask for strong election guidelines, ST 16414/26 | [Council](https://data.consilium.europa.eu/doc/document/ST-16414-2026-INIT/en/pdf) |
 | 2026-11-30 | Facebook and Instagram: commitments made binding — notices and complaints | [press release](https://digital-strategy.ec.europa.eu/en/news/commission-accepts-metas-commitments-under-dsa-simplify-reporting-illegal-content-and-challenging) |
 | 2026-12-01 | Commission announces a delegated regulation on Article 40(1) | [page](https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/19916_en) |
+| 2026-12-01 | EDPB publishes a plain-language "at a glance" summary of Guidelines 3/2025 (no change to the text; self-dated November 2025, updated December 2026) | [summary](sources/edpb-edps/GL-3-2025_at-a-glance_2026-12-01.pdf) |
 | 2026-12-02 | EDPB model agreement for cooperation between regulators | [EDPB](https://www.edpb.europa.eu/documents/other-guidance/template-for-cross-regulatory-cooperation-agreements-0_en) |
 | 2026-12-03 | Netherlands: committee report on bill 37048 | [bill](https://zoek.officielebekendmakingen.nl/kst-37048-2.html) |
 | 2026-12-03 | Facebook and Instagram: preliminary findings — scam ads | [press release](https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failure-protect-instagram-and) |
