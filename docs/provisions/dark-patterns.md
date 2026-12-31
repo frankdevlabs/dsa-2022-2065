@@ -6,7 +6,7 @@
 
 - **Commission:** the first fine for this article is **EUR 45 million for X**, for the blue checkmark ([decision of 5 December 2025](../../extracts/enforcement/DEC-2025-12-05_x.md#article-1)). There are no guidelines under [Article 25(3)](../../extracts/adopted/REG-2022-2065_online-platforms-art19-28.md#article-25-3).
 - **EDPB:** the GDPR applies when a pattern works on personal data or on a choice about them ([GDPR and DSA](../gdpr-interplay.md#dark-patterns)).
-- **Proposal:** the Digital Fairness Act bans ten dark patterns for all traders, not only platforms ([Article 10](../../extracts/proposals/COM-2026-1100_dfa.md#article-10)). Where both apply, the DSA has priority ([Article 4(2)](../../extracts/proposals/COM-2026-1100_dfa.md#article-4)).
+- **Proposal:** the Digital Fairness Act bans ten dark patterns for all traders, not only platforms ([Article 10](../../extracts/proposals/COM-2026-1100_dfa.md#article-10)). In case of conflict the DSA has priority ([Article 4(2)](../../extracts/proposals/COM-2026-1100_dfa.md#article-4)).
 
 ## Current law
 

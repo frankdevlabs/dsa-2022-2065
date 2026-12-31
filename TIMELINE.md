@@ -56,7 +56,7 @@
 | 2025-01-20 | Code of conduct on illegal hate speech online + becomes part of the DSA | [page](https://digital-strategy.ec.europa.eu/en/policies/dsa-codes-conduct) |
 | 2025-01-24 | Request to the Court of Justice, C-47/25 (app store and loot boxes) | [EUR-Lex](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62025CN0047) |
 | 2025-02-04 | Netherlands: Uitvoeringswet in force | [text](extracts/transposition-nl/BWBR0050739_uitvoeringswet.md) |
-| 2025-02-13 | Code of conduct on disinformation becomes part of the DSA | [page](https://digital-strategy.ec.europa.eu/en/policies/dsa-codes-conduct) |
+| 2025-02-13 | Code of conduct on disinformation endorsed; in effect under the DSA since 1 July 2025 | [page](https://digital-strategy.ec.europa.eu/en/policies/dsa-codes-conduct) |
 | 2025-05-07 | Commission decides to take the Czech Republic, Spain, Cyprus, Poland and Portugal to the Court; closes the procedure against the Netherlands | [press release](https://ec.europa.eu/commission/presscorner/detail/en/ip_25_1081), [overview](https://digital-strategy.ec.europa.eu/en/policies/dsa-dscs) |
 | 2025-05-15 | TikTok: preliminary findings — ad repository | [press release](https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-tiktoks-ad-repository-breach-digital-services-act) |
 | 2025-05-27 | Pornhub, Stripchat, XNXX and XVideos: proceedings opened — minors | [press release](https://digital-strategy.ec.europa.eu/en/news/commission-opens-investigations-safeguard-minors-pornographic-content-under-digital-services-act) |
@@ -100,7 +100,7 @@
 | 2026-04-29 | Facebook and Instagram: preliminary findings — children under 13 | [press release](https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failing-prevent-minors-under-13) |
 | 2026-05-28 | **Temu: fine of EUR 200 million** — illegal products: risk assessment | [press release](https://digital-strategy.ec.europa.eu/en/news/commission-fines-temu-eu200-million-breaching-digital-services-act) |
 | 2026-05-29 | Consultation on draft guidelines for trusted flaggers opens (until 10 July) | [page](https://digital-strategy.ec.europa.eu/en/policies/trusted-flaggers-under-dsa) |
-| 2026-06-16 | Court of Justice, WebGroup and Coyote, C-188/24 and C-190/24: limits on national duties | [EUR-Lex](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62024CJ0188) |
+| 2026-06-16 | Court of Justice, WebGroup and Coyote, C-188/24 and C-190/24: limits on national duties; ranking in own interest is not neutral hosting | [text](extracts/court/C-188-24_webgroup-coyote.md) |
 | 2026-07-10 | Facebook and Instagram: preliminary findings — addictive design | [press release](https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-addictive-design-instagram-and-facebook-breach-digital-services-act) |
 | 2026-07-15 | X: action plan accepted | [press release](https://digital-strategy.ec.europa.eu/en/news/commission-accepts-xs-action-plan-comply-digital-services-act) |
 | 2026-07-20 | **AliExpress: fine of EUR 550 million** — illegal products | [press release](https://ec.europa.eu/commission/presscorner/detail/en/ip_26_1654) |

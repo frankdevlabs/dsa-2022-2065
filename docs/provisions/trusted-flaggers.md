@@ -5,7 +5,7 @@
 ## Where it stands
 
 - **Commission:** **final guidelines** [C(2026) 9129](https://digital-strategy.ec.europa.eu/en/policies/trusted-flaggers-under-dsa) of 16 December 2026 — [text](../../extracts/guidelines/C-2026-9129_trusted-flaggers.md#para-1). They explain the law and do not bind ([paragraph 20](../../extracts/guidelines/C-2026-9129_trusted-flaggers.md#para-20), [paragraph 21](../../extracts/guidelines/C-2026-9129_trusted-flaggers.md#para-21)).
-- **Numbers:** more than 80 organisations have the status ([paragraph 9](../../extracts/guidelines/C-2026-9129_trusted-flaggers.md#para-9)).
+- **Numbers:** almost 100 organisations have the status, says the [Commission page](https://digital-strategy.ec.europa.eu/en/policies/trusted-flaggers-under-dsa); the guidelines count more than 80 ([paragraph 9](../../extracts/guidelines/C-2026-9129_trusted-flaggers.md#para-9)).
 - **Netherlands:** the ACM recognised four: Stichting Brein, Meld Online Discriminatie, Stichting React and Offlimits ([figures](../netherlands.md#figures)).
 
 ## Current law

@@ -20,7 +20,7 @@ History: [`TIMELINE.md`](TIMELINE.md).
 
 ### European Commission — supervision, guidelines, evaluation
 
-- **Stage:** supervises **28 very large services**; proceedings against 13 services so far ([table](docs/enforcement.md#table)).
+- **Stage:** supervises **28 very large services**; proceedings against 12 of them, and against Stripchat, which is no longer designated ([table](docs/enforcement.md#table)).
 - **Latest act:** **fine of EUR 1.91 billion for TikTok**, 17 December 2026 ([press release](https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854)); final [guidelines on trusted flaggers](docs/provisions/trusted-flaggers.md), 16 December 2026.
 - **Owner:** Executive Vice-President Henna Virkkunen; DG CONNECT.
 - **Position:** the whole company group is "the provider" and can be fined ([contested](docs/fault-lines.md#provider)).
@@ -71,7 +71,7 @@ History: [`TIMELINE.md`](TIMELINE.md).
 | Body | Latest act (date) | Position |
 |---|---|---|
 | France and Spain | [ST 16414/26](https://data.consilium.europa.eu/doc/document/ST-16414-2026-INIT/en/pdf) (27 November 2026) | Want strong election guidelines soon; supported by Denmark, Estonia and Germany |
-| Spain, Portugal, Poland, Czech Republic | [Cases before the Court of Justice](docs/enforcement.md#courts) | Taken to court because their coordinator lacked powers |
+| Spain, Portugal, Poland, Czech Republic | [Cases before the Court of Justice](docs/enforcement.md#courts) | Taken to court because their coordinator lacked powers and penalty rules were missing |
 
 ## Next milestones to watch
 
@@ -84,7 +84,7 @@ History: [`TIMELINE.md`](TIMELINE.md).
 - [ ] **4 September 2027** — AliExpress: action plan carried out
 - [ ] **17 November 2027** — evaluation of the whole act ([Article 91(2)](extracts/adopted/REG-2022-2065_final-provisions-art84-93.md#article-91-2))
 
-No date: revised election guidelines; delegated regulation on [Article 40(1)](extracts/adopted/REG-2022-2065_vlops-art33-43.md#article-40-1); EDPB on [Article 40](extracts/adopted/REG-2022-2065_vlops-art33-43.md#article-40); Dutch bill on the Uitvoeringswet; judgments on the fines. ChatGPT, Reddit and Roblox must comply by January 2027; the exact day was not found.
+No date: revised election guidelines (the Board expected them before the end of 2026); EDPB on [Article 40](extracts/adopted/REG-2022-2065_vlops-art33-43.md#article-40); Dutch bill on the Uitvoeringswet; judgments on the fines. The delegated regulation on [Article 40(1)](extracts/adopted/REG-2022-2065_vlops-art33-43.md#article-40-1) is planned for the first quarter of 2027. ChatGPT, Reddit and Roblox must comply by January 2027; the exact day was not found.
 
 ## What changed in the latest text vs earlier reporting
 
@@ -103,6 +103,6 @@ Full comparison: [`docs/what-changed.md`](docs/what-changed.md).
 
 | Provision | DSA now | Proposal |
 |---|---|---|
-| [Minors](docs/provisions/minors.md#kids-act) | [Article 28(1)](extracts/adopted/REG-2022-2065_online-platforms-art19-28.md#article-28-1) | EU Kids Act: fixed duties; who meets them meets Article 28(1) |
+| [Minors](docs/provisions/minors.md#kids-act) | [Article 28(1)](extracts/adopted/REG-2022-2065_online-platforms-art19-28.md#article-28-1) | EU Kids Act: fixed duties; who meets them meets Article 28(1) for the matters covered |
 | [Dark patterns](docs/provisions/dark-patterns.md) | [Article 25](extracts/adopted/REG-2022-2065_online-platforms-art19-28.md#article-25) | Digital Fairness Act: ten banned patterns for all traders |
 | [Marketplaces](docs/provisions/marketplaces.md) | [Article 30](extracts/adopted/REG-2022-2065_marketplaces-art29-32.md#article-30), [Article 31](extracts/adopted/REG-2022-2065_marketplaces-art29-32.md#article-31) | European Product Act and Circular Economy Act: more information from sellers |

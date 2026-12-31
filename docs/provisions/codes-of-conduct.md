@@ -7,7 +7,7 @@
 | Code | Part of the DSA since | Signatories |
 |---|---|---|
 | **Illegal hate speech online +** | 20 January 2025 | 12, including X |
-| **Disinformation** | 13 February 2025 | More than 40, including Google, Meta, Microsoft and TikTok; **not X** |
+| **Disinformation** | 1 July 2025; endorsed on 13 February 2025 | More than 40, including Google, Meta, Microsoft and TikTok; **not X** |
 
 Both are listed on the [Commission page](https://digital-strategy.ec.europa.eu/en/policies/dsa-codes-conduct). The Board is looking at a possible code on **online fraud and scams** ([work plan 2027](https://ec.europa.eu/newsroom/dae/redirection/document/135359)).
 
@@ -33,4 +33,5 @@ In force. The Board works on a protocol for crises and incidents in the informat
 
 ## History
 
-- 20 January 2025 and 13 February 2025: the two codes became part of the DSA.
+- 20 January 2025: the hate speech code becomes part of the DSA.
+- 13 February 2025: disinformation code endorsed; in effect under the DSA since 1 July 2025 ([press release](https://ec.europa.eu/commission/presscorner/detail/en/ip_25_505)).
