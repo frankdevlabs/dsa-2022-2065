@@ -7,7 +7,7 @@
 | **Legal basis** | Article 114 TFEU |
 | **Applies** | In full since **17 February 2024** |
 | **Latest live workstream** | **[Evaluation](docs/pipeline.md#consultation-status-table)**, open until 22 January 2027; [revised election guidelines](docs/pipeline.md#awaited), final text awaited |
-| **As of** | **31 December 2026** (= `data/tracker-state.yaml` `last_run`) |
+| **As of** | **1 January 2027** (= `data/tracker-state.yaml` `last_run`) |
 
 > Personal project, **not legal advice**. See [`DISCLAIMER.md`](DISCLAIMER.md).
 
